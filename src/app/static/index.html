@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appliance Repair Assistant</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span> Repair Manual Lab</div>
+      <div id="system-status" class="status" role="status">Checking system</div>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">APPLIANCE DIAGNOSTICS</p>
+      <h1>Find the right repair step.</h1>
+      <p>Enter what you know about the appliance and what happens when you try to use it. If the model is unknown, start with the brand and appliance type to find candidate models.</p>
+    </section>
+    <section class="workbench" aria-label="Repair search">
+      <form id="question-form">
+        <label for="model">Appliance brand and model, if known</label>
+        <input id="model" name="model" type="text" maxlength="120" placeholder="Example: Keurig K75, or Keurig coffee maker — model unknown">
+        <label for="symptom">Symptom or repair goal</label>
+        <input id="symptom" name="symptom" type="text" maxlength="500" required placeholder="Example: Lights turn on, but no water enters the cup">
+        <label for="observed-test">Test result you observed (optional)</label>
+        <input id="observed-test" name="observed_test" type="text" maxlength="500" placeholder="Example: No test performed yet">
+        <label for="question">What would you like help with?</label>
+        <textarea id="question" name="question" rows="3" minlength="3" maxlength="500" required placeholder="Example: How can I safely release the door?"></textarea>
+        <div class="form-row">
+          <label class="select-label" for="mode">Retrieval
+            <select id="mode" name="mode">
+              <option value="hybrid">Hybrid</option>
+              <option value="tiered_hybrid">Tiered hybrid</option>
+              <option value="vector">Vector only</option>
+              <option value="graph">Graph only</option>
+              <option value="tiered_graph">Tiered graph</option>
+            </select>
+          </label>
+          <button id="submit" type="submit">Search manuals</button>
+        </div>
+      </form>
+    </section>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <section id="identification-section" class="panel hidden" aria-labelledby="identification-heading">
+      <h2 id="identification-heading">Identify your appliance</h2>
+      <div id="identification"></div>
+    </section>
+    <section id="answer-section" class="panel hidden" aria-labelledby="answer-heading">
+      <p class="eyebrow">CITED GUIDANCE</p>
+      <h2 id="answer-heading">Answer</h2>
+      <div id="answer"></div>
+    </section>
+    <section id="sources-section" class="panel hidden" aria-labelledby="sources-heading">
+      <p class="eyebrow">SOURCE EVIDENCE</p>
+      <h2 id="sources-heading">Manual steps</h2>
+      <div id="sources"></div>
+    </section>
+    <footer>Manual evidence is presented for reference. Review each cited step against the linked original guide.</footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1508 @@
+{
+  "graph_source": "csv",
+  "case_count": 28,
+  "k": 5,
+  "modes": {
+    "graph": {
+      "recall_at_k": 0.929,
+      "mrr": 0.929,
+      "top1_manual_accuracy": 0.929,
+      "median_latency_ms": 1.8,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ],
+          "latency_ms": 2.9
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "4343",
+            "4343",
+            "13026"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "10258",
+            "10258",
+            "10258"
+          ],
+          "latency_ms": 1.9
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "103064",
+            "103983"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": null,
+          "top_doc_ids": [
+            "11053",
+            "11053",
+            "11053",
+            "11053",
+            "11053"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "103064",
+            "103983"
+          ],
+          "latency_ms": 1.5
+        },
+        {
+          "query": "Cuisinart CSB-75 hand blender power switch board",
+          "expected_doc_id": "51204",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "51204",
+            "51204",
+            "51204",
+            "51204",
+            "51204"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Shark Steam Pocket Mop leaking water tank bladder",
+          "expected_doc_id": "101224",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "101224",
+            "101224",
+            "101224",
+            "106714",
+            "106714"
+          ],
+          "latency_ms": 1.9
+        },
+        {
+          "query": "Roomba 595 Pet Series battery change",
+          "expected_doc_id": "99922",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "99922",
+            "99922",
+            "99922",
+            "99922",
+            "99922"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "Magic Bullet MB1001B activator replacement",
+          "expected_doc_id": "52096",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "52096",
+            "52096",
+            "52096",
+            "52096",
+            "52096"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "AmazonBasics B00Q3KFX8U drive gear",
+          "expected_doc_id": "62156",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "62156",
+            "62156",
+            "62156",
+            "62156",
+            "62156"
+          ],
+          "latency_ms": 1.4
+        },
+        {
+          "query": "Shark Pet Perfect II front brush motor",
+          "expected_doc_id": "96045",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "96045",
+            "96045",
+            "96045",
+            "96045",
+            "96045"
+          ],
+          "latency_ms": 2.9
+        },
+        {
+          "query": "KitchenAid KHM512ER eject button spring",
+          "expected_doc_id": "60611",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60611",
+            "60611",
+            "60611",
+            "60611",
+            "60611"
+          ],
+          "latency_ms": 1.9
+        },
+        {
+          "query": "Waring Pro SB30 rubber stoppers and plastic leg",
+          "expected_doc_id": "31112",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "31112",
+            "31112",
+            "31112",
+            "31112",
+            "30746"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "Eureka EasyClean 71C damaged power cord",
+          "expected_doc_id": "100557",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "100557",
+            "100557",
+            "100557",
+            "100557",
+            "100557"
+          ],
+          "latency_ms": 2.0
+        },
+        {
+          "query": "Dyson Ball Multi Floor upright wheels",
+          "expected_doc_id": "78275",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "78275",
+            "78275",
+            "78275",
+            "78275",
+            "78275"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Shark Navigator Freestyle SV1106 roller belt",
+          "expected_doc_id": "103106",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "103106",
+            "103106",
+            "103106",
+            "103106",
+            "103106"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "Sanitaire SC684 front wheel replacement",
+          "expected_doc_id": "11020",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "11020",
+            "11020",
+            "11020",
+            "11020",
+            "11020"
+          ],
+          "latency_ms": 2.4
+        },
+        {
+          "query": "Keurig K40 spring replacement",
+          "expected_doc_id": "60630",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60630",
+            "60630",
+            "60630",
+            "60630",
+            "56854"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "Shark Professional Steam Pocket Mop heating element",
+          "expected_doc_id": "106720",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "106720",
+            "106720",
+            "106720",
+            "106720",
+            "106720"
+          ],
+          "latency_ms": 1.9
+        },
+        {
+          "query": "Honeywell HY-204 control panel",
+          "expected_doc_id": "32080",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "32080",
+            "32080",
+            "32080",
+            "32080",
+            "106265"
+          ],
+          "latency_ms": 1.4
+        },
+        {
+          "query": "Roomba 770 main wheels",
+          "expected_doc_id": "72236",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "72236",
+            "72236",
+            "72236",
+            "72236",
+            "72236"
+          ],
+          "latency_ms": 1.5
+        },
+        {
+          "query": "Keurig BVMC-KG5 is clogged",
+          "expected_doc_id": "61889",
+          "first_relevant_rank": null,
+          "top_doc_ids": [
+            "11053",
+            "11053",
+            "11053",
+            "11053",
+            "11053"
+          ],
+          "latency_ms": 1.4
+        },
+        {
+          "query": "clean bObsweep robotic vacuum front wheel",
+          "expected_doc_id": "26959",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "26959",
+            "26959",
+            "26959",
+            "26959",
+            "26959"
+          ],
+          "latency_ms": 3.0
+        },
+        {
+          "query": "Braun Aromaster KF440 heating element",
+          "expected_doc_id": "33090",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "33090",
+            "33090",
+            "33090",
+            "33090",
+            "33090"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "Shark Navigator NV360 power button",
+          "expected_doc_id": "98641",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "98641",
+            "98641",
+            "98641",
+            "98641",
+            "98641"
+          ],
+          "latency_ms": 1.8
+        }
+      ]
+    },
+    "tiered_graph": {
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "top1_manual_accuracy": 1.0,
+      "median_latency_ms": 2.1,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "39258",
+            "39258",
+            "79564"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "13026",
+            "13026",
+            "103598"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "89144",
+            "89144",
+            "52108"
+          ],
+          "latency_ms": 2.3
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "50262",
+            "50262",
+            "52076"
+          ],
+          "latency_ms": 2.5
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "105224",
+            "105224",
+            "106720"
+          ],
+          "latency_ms": 1.9
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "106642",
+            "106642",
+            "10888"
+          ],
+          "latency_ms": 2.4
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "100177",
+            "100177",
+            "100179"
+          ],
+          "latency_ms": 2.2
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "98487",
+            "98487",
+            "4825"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Cuisinart CSB-75 hand blender power switch board",
+          "expected_doc_id": "51204",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "51204",
+            "51204",
+            "10973",
+            "10973",
+            "11132"
+          ],
+          "latency_ms": 2.9
+        },
+        {
+          "query": "Shark Steam Pocket Mop leaking water tank bladder",
+          "expected_doc_id": "101224",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "101224",
+            "101224",
+            "106714",
+            "106714",
+            "106642"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Roomba 595 Pet Series battery change",
+          "expected_doc_id": "99922",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "99922",
+            "99922",
+            "100167",
+            "100167",
+            "99930"
+          ],
+          "latency_ms": 2.0
+        },
+        {
+          "query": "Magic Bullet MB1001B activator replacement",
+          "expected_doc_id": "52096",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "52096",
+            "52096",
+            "72307",
+            "72307",
+            "52097"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "AmazonBasics B00Q3KFX8U drive gear",
+          "expected_doc_id": "62156",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "62156",
+            "62156",
+            "62160",
+            "62160",
+            "62161"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "Shark Pet Perfect II front brush motor",
+          "expected_doc_id": "96045",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "96045",
+            "96045",
+            "78753",
+            "78753",
+            "96044"
+          ],
+          "latency_ms": 4.0
+        },
+        {
+          "query": "KitchenAid KHM512ER eject button spring",
+          "expected_doc_id": "60611",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60611",
+            "60611",
+            "60035",
+            "60035",
+            "60042"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Waring Pro SB30 rubber stoppers and plastic leg",
+          "expected_doc_id": "31112",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "31112",
+            "31112",
+            "30746",
+            "30746",
+            "30614"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Eureka EasyClean 71C damaged power cord",
+          "expected_doc_id": "100557",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "100557",
+            "100557",
+            "100544",
+            "100544",
+            "107048"
+          ],
+          "latency_ms": 2.9
+        },
+        {
+          "query": "Dyson Ball Multi Floor upright wheels",
+          "expected_doc_id": "78275",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "78275",
+            "78275",
+            "78274",
+            "78274",
+            "88773"
+          ],
+          "latency_ms": 1.8
+        },
+        {
+          "query": "Shark Navigator Freestyle SV1106 roller belt",
+          "expected_doc_id": "103106",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "103106",
+            "103106",
+            "98443",
+            "98443",
+            "72378"
+          ],
+          "latency_ms": 2.1
+        },
+        {
+          "query": "Sanitaire SC684 front wheel replacement",
+          "expected_doc_id": "11020",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "11020",
+            "11020",
+            "36863",
+            "36863",
+            "26959"
+          ],
+          "latency_ms": 3.2
+        },
+        {
+          "query": "Keurig K40 spring replacement",
+          "expected_doc_id": "60630",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60630",
+            "60630",
+            "56854",
+            "56854",
+            "60843"
+          ],
+          "latency_ms": 2.2
+        },
+        {
+          "query": "Shark Professional Steam Pocket Mop heating element",
+          "expected_doc_id": "106720",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "106720",
+            "106720",
+            "106642",
+            "106642",
+            "105253"
+          ],
+          "latency_ms": 2.2
+        },
+        {
+          "query": "Honeywell HY-204 control panel",
+          "expected_doc_id": "32080",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "32080",
+            "32080",
+            "106265",
+            "106265",
+            "78455"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "Roomba 770 main wheels",
+          "expected_doc_id": "72236",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "72236",
+            "72236",
+            "22889",
+            "22889",
+            "36871"
+          ],
+          "latency_ms": 1.6
+        },
+        {
+          "query": "Keurig BVMC-KG5 is clogged",
+          "expected_doc_id": "61889",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "61889",
+            "61889",
+            "108490",
+            "108490",
+            "108491"
+          ],
+          "latency_ms": 1.7
+        },
+        {
+          "query": "clean bObsweep robotic vacuum front wheel",
+          "expected_doc_id": "26959",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "26959",
+            "26959",
+            "36863",
+            "36863",
+            "11020"
+          ],
+          "latency_ms": 3.8
+        },
+        {
+          "query": "Braun Aromaster KF440 heating element",
+          "expected_doc_id": "33090",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "33090",
+            "33090",
+            "105224",
+            "105224",
+            "106720"
+          ],
+          "latency_ms": 2.0
+        },
+        {
+          "query": "Shark Navigator NV360 power button",
+          "expected_doc_id": "98641",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "98641",
+            "98641",
+            "19511",
+            "19511",
+            "98443"
+          ],
+          "latency_ms": 2.4
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "top1_manual_accuracy": 1.0,
+      "median_latency_ms": 8.1,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ],
+          "latency_ms": 8.0
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "4343",
+            "4343",
+            "13026"
+          ],
+          "latency_ms": 7.3
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ],
+          "latency_ms": 7.4
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "10258",
+            "10258",
+            "10258"
+          ],
+          "latency_ms": 8.0
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "33090",
+            "33090"
+          ],
+          "latency_ms": 7.0
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "52388",
+            "14146"
+          ],
+          "latency_ms": 7.7
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ],
+          "latency_ms": 7.5
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "4825",
+            "4825"
+          ],
+          "latency_ms": 7.2
+        },
+        {
+          "query": "Cuisinart CSB-75 hand blender power switch board",
+          "expected_doc_id": "51204",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "51204",
+            "51204",
+            "51204",
+            "51204",
+            "51204"
+          ],
+          "latency_ms": 9.3
+        },
+        {
+          "query": "Shark Steam Pocket Mop leaking water tank bladder",
+          "expected_doc_id": "101224",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "101224",
+            "101224",
+            "101224",
+            "106714",
+            "106714"
+          ],
+          "latency_ms": 8.6
+        },
+        {
+          "query": "Roomba 595 Pet Series battery change",
+          "expected_doc_id": "99922",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "99922",
+            "99922",
+            "99922",
+            "99922",
+            "99922"
+          ],
+          "latency_ms": 8.2
+        },
+        {
+          "query": "Magic Bullet MB1001B activator replacement",
+          "expected_doc_id": "52096",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "52096",
+            "52096",
+            "52096",
+            "52096",
+            "52096"
+          ],
+          "latency_ms": 7.8
+        },
+        {
+          "query": "AmazonBasics B00Q3KFX8U drive gear",
+          "expected_doc_id": "62156",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "62156",
+            "62156",
+            "62156",
+            "62156",
+            "62156"
+          ],
+          "latency_ms": 8.6
+        },
+        {
+          "query": "Shark Pet Perfect II front brush motor",
+          "expected_doc_id": "96045",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "96045",
+            "96045",
+            "96045",
+            "96045",
+            "96045"
+          ],
+          "latency_ms": 9.9
+        },
+        {
+          "query": "KitchenAid KHM512ER eject button spring",
+          "expected_doc_id": "60611",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60611",
+            "60611",
+            "60611",
+            "60611",
+            "60611"
+          ],
+          "latency_ms": 8.4
+        },
+        {
+          "query": "Waring Pro SB30 rubber stoppers and plastic leg",
+          "expected_doc_id": "31112",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "31112",
+            "31112",
+            "31112",
+            "31112",
+            "30746"
+          ],
+          "latency_ms": 8.6
+        },
+        {
+          "query": "Eureka EasyClean 71C damaged power cord",
+          "expected_doc_id": "100557",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "100557",
+            "100557",
+            "100557",
+            "100557",
+            "100557"
+          ],
+          "latency_ms": 9.6
+        },
+        {
+          "query": "Dyson Ball Multi Floor upright wheels",
+          "expected_doc_id": "78275",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "78275",
+            "78275",
+            "78275",
+            "78275",
+            "78275"
+          ],
+          "latency_ms": 8.5
+        },
+        {
+          "query": "Shark Navigator Freestyle SV1106 roller belt",
+          "expected_doc_id": "103106",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "103106",
+            "103106",
+            "103106",
+            "103106",
+            "103106"
+          ],
+          "latency_ms": 8.4
+        },
+        {
+          "query": "Sanitaire SC684 front wheel replacement",
+          "expected_doc_id": "11020",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "11020",
+            "11020",
+            "11020",
+            "11020",
+            "11020"
+          ],
+          "latency_ms": 8.7
+        },
+        {
+          "query": "Keurig K40 spring replacement",
+          "expected_doc_id": "60630",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60630",
+            "60630",
+            "60630",
+            "60630",
+            "56854"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "Shark Professional Steam Pocket Mop heating element",
+          "expected_doc_id": "106720",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "106720",
+            "106720",
+            "106720",
+            "106720",
+            "106720"
+          ],
+          "latency_ms": 6.9
+        },
+        {
+          "query": "Honeywell HY-204 control panel",
+          "expected_doc_id": "32080",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "32080",
+            "32080",
+            "32080",
+            "32080",
+            "32061"
+          ],
+          "latency_ms": 8.4
+        },
+        {
+          "query": "Roomba 770 main wheels",
+          "expected_doc_id": "72236",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "72236",
+            "72236",
+            "72236",
+            "72236",
+            "72236"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "Keurig BVMC-KG5 is clogged",
+          "expected_doc_id": "61889",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "61889",
+            "61889",
+            "61889",
+            "61889",
+            "61889"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "clean bObsweep robotic vacuum front wheel",
+          "expected_doc_id": "26959",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "26959",
+            "26959",
+            "26959",
+            "26959",
+            "26959"
+          ],
+          "latency_ms": 9.6
+        },
+        {
+          "query": "Braun Aromaster KF440 heating element",
+          "expected_doc_id": "33090",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "33090",
+            "33090",
+            "33090",
+            "33090",
+            "33090"
+          ],
+          "latency_ms": 8.2
+        },
+        {
+          "query": "Shark Navigator NV360 power button",
+          "expected_doc_id": "98641",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "98641",
+            "98641",
+            "98641",
+            "98641",
+            "98641"
+          ],
+          "latency_ms": 7.7
+        }
+      ]
+    },
+    "tiered_hybrid": {
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "top1_manual_accuracy": 1.0,
+      "median_latency_ms": 7.9,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "79564",
+            "79564",
+            "104591"
+          ],
+          "latency_ms": 8.4
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "13026",
+            "13026",
+            "108492"
+          ],
+          "latency_ms": 7.7
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "88842",
+            "52108",
+            "100177"
+          ],
+          "latency_ms": 7.8
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "50262",
+            "50262",
+            "52620"
+          ],
+          "latency_ms": 8.3
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "33090",
+            "4913",
+            "33090"
+          ],
+          "latency_ms": 7.3
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3533",
+            "14146",
+            "14146",
+            "31229",
+            "26600"
+          ],
+          "latency_ms": 8.0
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "100177",
+            "100177",
+            "100179"
+          ],
+          "latency_ms": 8.1
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4825",
+            "4825",
+            "98487"
+          ],
+          "latency_ms": 7.3
+        },
+        {
+          "query": "Cuisinart CSB-75 hand blender power switch board",
+          "expected_doc_id": "51204",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "51204",
+            "51204",
+            "51330",
+            "51328",
+            "51204"
+          ],
+          "latency_ms": 8.9
+        },
+        {
+          "query": "Shark Steam Pocket Mop leaking water tank bladder",
+          "expected_doc_id": "101224",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "101224",
+            "101224",
+            "106714",
+            "106714",
+            "106642"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "Roomba 595 Pet Series battery change",
+          "expected_doc_id": "99922",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "99922",
+            "99922",
+            "71833",
+            "71833",
+            "22511"
+          ],
+          "latency_ms": 7.1
+        },
+        {
+          "query": "Magic Bullet MB1001B activator replacement",
+          "expected_doc_id": "52096",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "52096",
+            "52096",
+            "72307",
+            "72307",
+            "52097"
+          ],
+          "latency_ms": 6.8
+        },
+        {
+          "query": "AmazonBasics B00Q3KFX8U drive gear",
+          "expected_doc_id": "62156",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "62156",
+            "62156",
+            "62160",
+            "62160",
+            "62161"
+          ],
+          "latency_ms": 7.8
+        },
+        {
+          "query": "Shark Pet Perfect II front brush motor",
+          "expected_doc_id": "96045",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "96045",
+            "96045",
+            "78753",
+            "78753",
+            "80530"
+          ],
+          "latency_ms": 10.5
+        },
+        {
+          "query": "KitchenAid KHM512ER eject button spring",
+          "expected_doc_id": "60611",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60611",
+            "60611",
+            "60035",
+            "60035",
+            "103467"
+          ],
+          "latency_ms": 8.2
+        },
+        {
+          "query": "Waring Pro SB30 rubber stoppers and plastic leg",
+          "expected_doc_id": "31112",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "31112",
+            "31112",
+            "30746",
+            "30746",
+            "30614"
+          ],
+          "latency_ms": 8.4
+        },
+        {
+          "query": "Eureka EasyClean 71C damaged power cord",
+          "expected_doc_id": "100557",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "100557",
+            "100557",
+            "100557",
+            "100557",
+            "100557"
+          ],
+          "latency_ms": 9.1
+        },
+        {
+          "query": "Dyson Ball Multi Floor upright wheels",
+          "expected_doc_id": "78275",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "78275",
+            "78275",
+            "78274",
+            "78274",
+            "78275"
+          ],
+          "latency_ms": 8.1
+        },
+        {
+          "query": "Shark Navigator Freestyle SV1106 roller belt",
+          "expected_doc_id": "103106",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "103106",
+            "103106",
+            "98443",
+            "98443",
+            "72378"
+          ],
+          "latency_ms": 8.0
+        },
+        {
+          "query": "Sanitaire SC684 front wheel replacement",
+          "expected_doc_id": "11020",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "11020",
+            "11020",
+            "11020",
+            "11020",
+            "11020"
+          ],
+          "latency_ms": 9.2
+        },
+        {
+          "query": "Keurig K40 spring replacement",
+          "expected_doc_id": "60630",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "60630",
+            "60630",
+            "56854",
+            "56854",
+            "60843"
+          ],
+          "latency_ms": 7.4
+        },
+        {
+          "query": "Shark Professional Steam Pocket Mop heating element",
+          "expected_doc_id": "106720",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "106720",
+            "106720",
+            "106642",
+            "106642",
+            "106265"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "Honeywell HY-204 control panel",
+          "expected_doc_id": "32080",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "32080",
+            "32080",
+            "32061",
+            "51133",
+            "32086"
+          ],
+          "latency_ms": 6.9
+        },
+        {
+          "query": "Roomba 770 main wheels",
+          "expected_doc_id": "72236",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "72236",
+            "72236",
+            "80535",
+            "80535",
+            "99576"
+          ],
+          "latency_ms": 7.4
+        },
+        {
+          "query": "Keurig BVMC-KG5 is clogged",
+          "expected_doc_id": "61889",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "61889",
+            "61889",
+            "13026",
+            "13026",
+            "44713"
+          ],
+          "latency_ms": 7.6
+        },
+        {
+          "query": "clean bObsweep robotic vacuum front wheel",
+          "expected_doc_id": "26959",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "26959",
+            "26959",
+            "11020",
+            "11020",
+            "36863"
+          ],
+          "latency_ms": 10.0
+        },
+        {
+          "query": "Braun Aromaster KF440 heating element",
+          "expected_doc_id": "33090",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "33090",
+            "33090",
+            "32367",
+            "32368",
+            "32367"
+          ],
+          "latency_ms": 7.3
+        },
+        {
+          "query": "Shark Navigator NV360 power button",
+          "expected_doc_id": "98641",
+          "first_relevant_rank": 1,
+          "top_doc_ids": [
+            "98641",
+            "98641",
+            "98641",
+            "98641",
+            "98643"
+          ],
+          "latency_ms": 8.2
+        }
+      ]
+    }
+  },
+  "changes": {
+    "tiered_graph": {
+      "gains": [
+        "Roomba 4100 filter clogged with dust",
+        "Keurig BVMC-KG5 is clogged"
+      ],
+      "regressions": []
+    },
+    "tiered_hybrid": {
+      "gains": [],
+      "regressions": []
+    }
+  }
+}

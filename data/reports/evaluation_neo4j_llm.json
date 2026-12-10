@@ -1,0 +1,1108 @@
+{
+  "graph_source": "neo4j",
+  "case_count": 8,
+  "k": 5,
+  "answer_context_k": 8,
+  "answer_modes": [
+    "hybrid"
+  ],
+  "answer_quality_status": "run",
+  "modes": {
+    "vector": {
+      "recall_at_k": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "step_order_metadata_valid": true,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "79564",
+            "79564",
+            "3533"
+          ]
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "4343",
+            "4343",
+            "60630"
+          ]
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ]
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "10258",
+            "10258",
+            "10258"
+          ]
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "62499",
+            "72115"
+          ]
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "14146",
+            "14146",
+            "14146",
+            "3533"
+          ]
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ]
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "60831",
+            "4825"
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "recall_at_k": 0.875,
+      "mean_reciprocal_rank": 0.875,
+      "step_order_metadata_valid": true,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ]
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "4343",
+            "4343",
+            "13026"
+          ]
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ]
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "10258",
+            "10258",
+            "10258"
+          ]
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "103064",
+            "103983"
+          ]
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ]
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": null,
+          "recall_at_k": false,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "11053",
+            "11053",
+            "11053",
+            "11053",
+            "11053"
+          ]
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "103064",
+            "103983"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_k": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "step_order_metadata_valid": true,
+      "cases": [
+        {
+          "query": "Kenmore HE3 washer F-DL door lock error",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "3533",
+            "3533"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 3,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 1,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The F-DL door lock error could indicate an issue with the door lock mechanism, possibly due to a stuck or misaligned door latch.",
+            "diagnosis_citations": [
+              "S1"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Unplug the washing machine to ensure safety before proceeding.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Remove the bottom front panel by using a Torx T20 screwdriver or a 9/32\" socket wrench or driver to remove the three screws, and then access the door latch mechanism.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Pull down the 1\" diameter ring behind the door latch to release the door lock.",
+                "citations": [
+                  "S1"
+                ]
+              }
+            ],
+            "safety_notes": [
+              {
+                "note": "Do not attempt to duplicate these repairs yourself unless you understand how to safely perform electronic repairs in general. Wear safety glasses when soldering, and wash your hands thoroughly after handling lead solder.",
+                "citations": [
+                  "S2"
+                ]
+              }
+            ],
+            "uncertainty": "The evidence does not confirm the exact cause of the F-DL door lock error, but it suggests that a stuck or misaligned door latch could be the issue. Further diagnosis may be required to determine the exact cause.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "3533",
+                "step_id": "16904",
+                "order": 0,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "The F-DL door lock error may indicate an inability to open the door, trapping your damp clothes inside. This first step is optional, and explains how to release the door lock manually. Unplug the washing machine! Using a Torx T20 screwdriver or a 9/32\" socket wrench or driver, remove the three screws along the bottom front of the washer, and remove the panel. Reach up inside the right hand side behind the door latch, and you should be able to feel a 1\" diameter ring. Grab the ring with your fingers, and pull it down toward the floor. It will release the door lock.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "3533",
+                "step_id": "17145",
+                "order": 1,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "DANGER! Improper handling of live electrical circuits can cause electrocution, fire, and/or death! Do not attempt to duplicate these repairs yourself unless you understand how to safely perform electronic repairs in general. If you do, be sure you take proper safety precautions. Wear safety glasses when soldering. You could spatter molten solder or rosin in your eye and go blind. Unplug the washer before opening the cabinet. You could electrocute yourself. Wash your hands thoroughly after handling lead solder (especially if you are a smoker.) WARNING! If you try this and do it wrong you could wreck your circuit board. You could wreck your washer. Your washer could unexpectedly start running water and flood your house (that actually happened to a friend of mine who also owned this washer.) You could burn yourself. You could burn your house down. I am not kidding about any of these safety precautions or risks. And I can not be held responsible for actions you take on your own. You assume full responsibility for any consequences of following this guide. Call a qualified repair person if you are uncomfortable with any of these steps.",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "3533",
+                "step_id": "16906",
+                "order": 2,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Unplug the main power cord. To remove the lid, remove the three screws along the back that hold it in place using either a T20 Torx screwdriver or a 9/32\" socket driver. Slide the top panel toward the back of the machine about one half of an inch, and lift the top panel up and off.",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "3533",
+                "step_id": "16907",
+                "order": 3,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Mark the wires and note how the cables are routed, so you can return them to their original routes after disassembly. Either apply wire labels, or take a fine-tipped permanent marker and as you disconnect each connector mark it with the two letter name of the mating socket, which you will find stamped on the plastic of the control unit's housing. A flashlight will help reading the letters along the left side of the control unit.",
+                "quality_flag": null
+              },
+              {
+                "id": "S5",
+                "doc_id": "3533",
+                "step_id": "16908",
+                "order": 4,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Remove the control unit by very gently prying up the two outside tabs that hold it to the top crossbar with a flat bladed screwdriver and simultaneously sliding the control unit toward the front of the washer. Only the outer two tabs have a locking notch holding the control unit to the crossbar. The middle tab is there just for support. Open the gray housing of the control unit by gently prying the side tabs open. Remove the circuit board the same way, by gently prying open the tabs holding it down.",
+                "quality_flag": null
+              },
+              {
+                "id": "S6",
+                "doc_id": "3533",
+                "step_id": "16909",
+                "order": 5,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "There are three or five relays on the circuit board. K6 is an OMRON G2RL-1A-E, 12VDC, and rated to switch 16A at 250 VAC. K1 and K4 are both OMRON G5LE-1-VD, 12 VDC, and rated to switch 10A at 250 VAC. K1 controls the door lock solenoid. I found the contacts on it were blackened due to arcing. I didn't bother to find out what the other two relays do, but I cleaned them all anyway. Another repairer says that only K1 & K4 were inspected; K1 had significant contanimation & K4 looked new by comparison. Treated K1 only with all problems resolved! Unsolder one relay at a time from the circuit board, clean or replace it, then solder it back in position. To unsolder a relay, start by heating the solder at one end of the relay, and gently pull the relay's plastic package with a finger on the hand holding the circuit board. Use solder wick to remove excess solder. After making progress at one end, switch to desoldering the contacts at the other end of the relay in the same fashion. To clean a relay, open its plastic case. Blow out the dust and grit. Dress the relay contacts with a small piece of folded-in-half 200-400 grit sandpaper, treated with contact cleaner. Replace the plastic case on the relay. Solder the relay back onto the circuit board, and repeat with the next relay until all relays are cleaned and/or replaced.",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "Keurig K75 water pump replacement",
+          "expected_doc_id": "4343",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4343",
+            "4343",
+            "4343",
+            "4343",
+            "13026"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 4,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 1,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The Keurig K75 water pump may need replacement due to failure.",
+            "diagnosis_citations": [
+              "S4"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Unplug the Keurig K75 to avoid electric shock.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Remove the water reservoir and cup rest, setting them aside.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Remove the bottom cover by unscrewing 5 screws and drilling out the rivet connecting the ground rivets to the cover. Do not remove the feet.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Remove the water pump by unscrewing the two screws attached to the pump, cutting the cable ties on the two hoses, and unsoldering the two wires attached to the pump.",
+                "citations": [
+                  "S3"
+                ]
+              }
+            ],
+            "safety_notes": [
+              {
+                "note": "Always unplug the unit before attempting any repairs to avoid electric shock.",
+                "citations": [
+                  "S1"
+                ]
+              }
+            ],
+            "uncertainty": "The diagnosis of the water pump failure is based on the assumption that the pump is not functioning properly. The exact nature of the failure is not specified in the provided evidence.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "4343",
+                "step_id": "20075",
+                "order": 0,
+                "title": "Keurig K75 Water Pump Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Keurig+K75+Water+Pump+Replacement/4343",
+                "text": "Here she is. Now lets take her apart! Be sure to unplug the unit or risk a dangerous electric shock. Remove the water reservoir and the cup rest; set them aside.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "4343",
+                "step_id": "20077",
+                "order": 1,
+                "title": "Keurig K75 Water Pump Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Keurig+K75+Water+Pump+Replacement/4343",
+                "text": "Start by removing the bottom cover. These 5 screws hold it on, remove them. This rivet connects the ground rivets to the cover, it will need to be drilled out to fully remove the cover. Do not remove the feet as it is not necessary.",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "4343",
+                "step_id": "20080",
+                "order": 2,
+                "title": "Keurig K75 Water Pump Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Keurig+K75+Water+Pump+Replacement/4343",
+                "text": "View without cover. Here is the water pump. Water tank Inlet, remove the two screws as it is attached to the pump Remove these screws to free the pump. once free *carefully* cut the cable ties on the two hoses so it can be removed Once all the lines are free you will need to un-solder the two wires attached to the pump so that it can be fully removed.",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "4343",
+                "step_id": "20082",
+                "order": 3,
+                "title": "Keurig K75 Water Pump Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Keurig+K75+Water+Pump+Replacement/4343",
+                "text": "And there you have it. If you have a new one you can now install it. Don't forget to replace those zip ties that you cut off. If you don't have a new one you can try to fix this one by removing these four screws and removing any blockage. Now Keurig doesn't stock spare parts, so unless you can get your hands on another broken machine you will need to fix the existing motor or source a new one. Radio Shack stocks small motors like this, they won't be exact but with a little modification you should be able to get it working.",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "clean Roomba 4100 air filter",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 6,
+            "diagnosis_cited": true,
+            "uncertainty_reported": false,
+            "safety_notes": 0,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The air filter needs cleaning or replacement.",
+            "diagnosis_citations": [
+              "S5"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Slide out back bin by pressing the unmarked button on top of the Roomba.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Slide out yellow bar on particle bin to access filter.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "This is the air filter assembly.",
+                "citations": [
+                  "S3"
+                ]
+              },
+              {
+                "instruction": "Pop out filter mount by prying 2 points that hold it to the rest of the assembly.",
+                "citations": [
+                  "S4"
+                ]
+              },
+              {
+                "instruction": "Thoroughly clean or replace the air filter. This can be done with compressed air or by rinsing it with water.",
+                "citations": [
+                  "S5"
+                ]
+              },
+              {
+                "instruction": "Reassemble the air filter assembly and slide the particle bin back into place.",
+                "citations": [
+                  "S6"
+                ]
+              }
+            ],
+            "safety_notes": [],
+            "uncertainty": "",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "3936",
+                "step_id": "18605",
+                "order": 0,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Slide out back bin by pressing the unmarked button on top of the Roomba.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "3936",
+                "step_id": "18608",
+                "order": 1,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Slide out yellow bar on particle bin to access filter",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "3936",
+                "step_id": "18609",
+                "order": 2,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "This is the air filter assembly",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "3936",
+                "step_id": "18610",
+                "order": 3,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Pop out filter mount by prying 2 points that hold it to the rest of the assembly",
+                "quality_flag": null
+              },
+              {
+                "id": "S5",
+                "doc_id": "3936",
+                "step_id": "18612",
+                "order": 4,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Thoroughly clean or replace the air filter. This can be done with compressed air or by rinsing it with water.",
+                "quality_flag": null
+              },
+              {
+                "id": "S6",
+                "doc_id": "3936",
+                "step_id": "18613",
+                "order": 5,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Reassemble the air filter assembly and slide the particle bin back into place",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "Kenwood Chef A701A new feet replacement",
+          "expected_doc_id": "10258",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "10258",
+            "10258",
+            "10258",
+            "10258",
+            "10258"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 5,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 0,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The Kenwood Chef A701A may have issues with its feet, causing improper airflow and cooling of the motor.",
+            "diagnosis_citations": [
+              "S1"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Turn the Kenwood Chef A701A on its side and place a tea towel on your work surface to avoid scratching the side of the machine.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Use a small sharp knife or spudger to remove any debris blocking the hole, revealing enough of the old pin to grip with needle-nose pliers.",
+                "citations": [
+                  "S3"
+                ]
+              },
+              {
+                "instruction": "Turn the old pin anticlockwise to remove it, as it has a clockwise spiral.",
+                "citations": [
+                  "S3"
+                ]
+              },
+              {
+                "instruction": "Use the end of the pliers or a small screwdriver to remove the remnants of the old bung.",
+                "citations": [
+                  "S4"
+                ]
+              },
+              {
+                "instruction": "Insert the new bung and then the new pin into the center.",
+                "citations": [
+                  "S5"
+                ]
+              }
+            ],
+            "safety_notes": [],
+            "uncertainty": "The evidence does not provide a diagnosis of the fault, but it explains the importance of replacing the feet for proper airflow and cooling. The repair steps are based on the manual and are partial, as the full manual may contain additional steps not covered here.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "10258",
+                "step_id": "37755",
+                "order": 0,
+                "title": "Kenwood Chef A701A New Feet Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Kenwood+Chef+A701A+New+Feet+Replacement/10258",
+                "text": "Why put new feet on your Chef? It is important for proper airflow and cooling of the motor. The Chef is built to take air in and push it past the motor and out the bottom. No feet means the airflow is directed through the case where its not supposed to go. This is the consquence. Ewwwwwww! And this was after one vacuum. 40 years of flour from ebay!",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "10258",
+                "step_id": "37756",
+                "order": 1,
+                "title": "Kenwood Chef A701A New Feet Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Kenwood+Chef+A701A+New+Feet+Replacement/10258",
+                "text": "Turn the Kenwood on its side. Best to put a tea towel on your work surface to avoid scratching the side of the chef Here you can see the remains of the old foot and pin. Plus some blu-tac used by the previous owner to stabilise things a bit. Plus other grot.",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "10258",
+                "step_id": "37757",
+                "order": 2,
+                "title": "Kenwood Chef A701A New Feet Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Kenwood+Chef+A701A+New+Feet+Replacement/10258",
+                "text": "You'll need to dig away anything plugging the hole with a small sharp knife, or a spudger. The aim is to reveal enough of the old pin to get a grip on it with a small pair of needle nose pliers. when you've gripped the old pin, turn it anticlockwise- the pin has a clockwise spiral on it.",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "10258",
+                "step_id": "37758",
+                "order": 3,
+                "title": "Kenwood Chef A701A New Feet Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Kenwood+Chef+A701A+New+Feet+Replacement/10258",
+                "text": "Using the end of the pliers or a small screwdriver, once the pin is out, you should be able to prise out the remains of the old bung You can see the remains of the old bung and the clear socket in the photos",
+                "quality_flag": null
+              },
+              {
+                "id": "S5",
+                "doc_id": "10258",
+                "step_id": "37759",
+                "order": 4,
+                "title": "Kenwood Chef A701A New Feet Replacement",
+                "source_url": "https://www.ifixit.com/Guide/Kenwood+Chef+A701A+New+Feet+Replacement/10258",
+                "text": "Push the new bung in, then push the new pin in the centre.",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "test Starbucks Barista heating element",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "33090",
+            "33090"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 4,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 1,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The heating element may be faulty, but a zero or near-zero continuity reading does not definitively confirm this without further verification.",
+            "diagnosis_citations": [
+              "S2"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Unplug the appliance before proceeding.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Remove the 6 Phillips #1 screws from the back panel and remove the back panel.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Ensure the machine is turned off and unplugged. Use a multimeter set to continuity mode to test the heating element by placing the leads on the two 90-degree prongs. A zero or near-zero reading does not confirm an open circuit; verify with the meter and component specifications or a qualified technician.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Follow the manufacturer's instructions to run the de-calcifying agent through the machine to ensure proper cleaning and operation.",
+                "citations": [
+                  "S3"
+                ]
+              }
+            ],
+            "safety_notes": [
+              {
+                "note": "Always ensure the machine is off and unplugged before performing any maintenance.",
+                "citations": [
+                  "S1",
+                  "S2",
+                  "S3"
+                ]
+              }
+            ],
+            "uncertainty": "The evidence suggests testing the heating element, but a zero or near-zero continuity reading does not definitively indicate a fault. Further verification is needed.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "4913",
+                "step_id": "22710",
+                "order": 0,
+                "title": "Testing the Starbucks Barista Heating Element",
+                "source_url": "https://www.ifixit.com/Guide/Testing+the+Starbucks+Barista+Heating+Element/4913",
+                "text": "Remove the 6 Phillips #1 screws from the back panel. Remove the back panel.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "4913",
+                "step_id": "22711",
+                "order": 1,
+                "title": "Testing the Starbucks Barista Heating Element",
+                "source_url": "https://www.ifixit.com/Guide/Testing+the+Starbucks+Barista+Heating+Element/4913",
+                "text": "Make sure the machine is turned off and unplugged. Set your voltmeter in continuity mode and place the leads on the two 90 degree prongs on the boiler's heating element. It does not matter which lead touches which prong as you're just testing for a break, or \"open\" in the heating element circuit. [The source's result interpretation is flagged pending verification.]",
+                "quality_flag": {
+                  "issue": "The manual treats a zero or near-zero continuity reading as an open circuit. General multimeter guidance distinguishes low resistance/continuity from OL/open. Do not recommend replacement based on a zero reading from this excerpt alone; verify with the meter and component specifications or a qualified technician.",
+                  "reference_url": "https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-check-fuse-with-multimeter"
+                }
+              },
+              {
+                "id": "S3",
+                "doc_id": "4913",
+                "step_id": "22712",
+                "order": 2,
+                "title": "Testing the Starbucks Barista Heating Element",
+                "source_url": "https://www.ifixit.com/Guide/Testing+the+Starbucks+Barista+Heating+Element/4913",
+                "text": "In the water reservoir, place mixture of de-calcifying agent and water as directed on the product label. Place a cup, to catch fluid, underneath the portafilter. Run Barista, as if making coffee, for the amount of time directed by the de-calcifying product. See the links section of the device page for further directions.",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "F-DL washer door will not open",
+          "expected_doc_id": "3533",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3533",
+            "3533",
+            "3533",
+            "52388",
+            "14146"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 3,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 1,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The F-DL door lock error may indicate an inability to open the door, trapping your damp clothes inside.",
+            "diagnosis_citations": [
+              "S1"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Unplug the washing machine.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Remove the three screws along the bottom front of the washer using a Torx T20 screwdriver or a 9/32\" socket wrench or driver, and remove the panel.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Reach up inside the right hand side behind the door latch, and pull the 1\" diameter ring down toward the floor to release the door lock.",
+                "citations": [
+                  "S1"
+                ]
+              }
+            ],
+            "safety_notes": [
+              {
+                "note": "Do not attempt to duplicate these repairs yourself unless you understand how to safely perform electronic repairs in general. If you do, be sure you take proper safety precautions.",
+                "citations": [
+                  "S2"
+                ]
+              }
+            ],
+            "uncertainty": "The evidence does not provide a full repair sequence for opening the door, and it does not confirm that the F-DL error is the only possible cause for the door not opening. Further diagnosis may be required.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "3533",
+                "step_id": "16904",
+                "order": 0,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "The F-DL door lock error may indicate an inability to open the door, trapping your damp clothes inside. This first step is optional, and explains how to release the door lock manually. Unplug the washing machine! Using a Torx T20 screwdriver or a 9/32\" socket wrench or driver, remove the three screws along the bottom front of the washer, and remove the panel. Reach up inside the right hand side behind the door latch, and you should be able to feel a 1\" diameter ring. Grab the ring with your fingers, and pull it down toward the floor. It will release the door lock.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "3533",
+                "step_id": "17145",
+                "order": 1,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "DANGER! Improper handling of live electrical circuits can cause electrocution, fire, and/or death! Do not attempt to duplicate these repairs yourself unless you understand how to safely perform electronic repairs in general. If you do, be sure you take proper safety precautions. Wear safety glasses when soldering. You could spatter molten solder or rosin in your eye and go blind. Unplug the washer before opening the cabinet. You could electrocute yourself. Wash your hands thoroughly after handling lead solder (especially if you are a smoker.) WARNING! If you try this and do it wrong you could wreck your circuit board. You could wreck your washer. Your washer could unexpectedly start running water and flood your house (that actually happened to a friend of mine who also owned this washer.) You could burn yourself. You could burn your house down. I am not kidding about any of these safety precautions or risks. And I can not be held responsible for actions you take on your own. You assume full responsibility for any consequences of following this guide. Call a qualified repair person if you are uncomfortable with any of these steps.",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "3533",
+                "step_id": "16906",
+                "order": 2,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Unplug the main power cord. To remove the lid, remove the three screws along the back that hold it in place using either a T20 Torx screwdriver or a 9/32\" socket driver. Slide the top panel toward the back of the machine about one half of an inch, and lift the top panel up and off.",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "3533",
+                "step_id": "16907",
+                "order": 3,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Mark the wires and note how the cables are routed, so you can return them to their original routes after disassembly. Either apply wire labels, or take a fine-tipped permanent marker and as you disconnect each connector mark it with the two letter name of the mating socket, which you will find stamped on the plastic of the control unit's housing. A flashlight will help reading the letters along the left side of the control unit.",
+                "quality_flag": null
+              },
+              {
+                "id": "S5",
+                "doc_id": "3533",
+                "step_id": "16908",
+                "order": 4,
+                "title": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+                "source_url": "https://www.ifixit.com/Guide/Repairing+Kenmore+Elite+HE3+Washer+Control+Board+Relays/3533",
+                "text": "Remove the control unit by very gently prying up the two outside tabs that hold it to the top crossbar with a flat bladed screwdriver and simultaneously sliding the control unit toward the front of the washer. Only the outer two tabs have a locking notch holding the control unit to the crossbar. The middle tab is there just for support. Open the gray housing of the control unit by gently prying the side tabs open. Remove the circuit board the same way, by gently prying open the tabs holding it down.",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "Roomba 4100 filter clogged with dust",
+          "expected_doc_id": "3936",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "3936",
+            "3936",
+            "3936",
+            "3936",
+            "3936"
+          ],
+          "answer_quality": {
+            "status": "validated",
+            "cited_steps": 6,
+            "diagnosis_cited": true,
+            "uncertainty_reported": true,
+            "safety_notes": 0,
+            "citation_and_order_checks_passed": true,
+            "validation_warnings": [],
+            "human_review_status": "pending"
+          },
+          "answer": {
+            "diagnosis": "The Roomba 4100 filter may be clogged with dust, which could affect its performance.",
+            "diagnosis_citations": [
+              "S1",
+              "S2",
+              "S3",
+              "S4",
+              "S5",
+              "S6"
+            ],
+            "repair_steps": [
+              {
+                "instruction": "Slide out the back bin by pressing the unmarked button on top of the Roomba.",
+                "citations": [
+                  "S1"
+                ]
+              },
+              {
+                "instruction": "Slide out the yellow bar on the particle bin to access the filter.",
+                "citations": [
+                  "S2"
+                ]
+              },
+              {
+                "instruction": "Identify the air filter assembly.",
+                "citations": [
+                  "S3"
+                ]
+              },
+              {
+                "instruction": "Pop out the filter mount by prying 2 points that hold it to the rest of the assembly.",
+                "citations": [
+                  "S4"
+                ]
+              },
+              {
+                "instruction": "Clean or replace the air filter. This can be done with compressed air or by rinsing it with water.",
+                "citations": [
+                  "S5"
+                ]
+              },
+              {
+                "instruction": "Reassemble the air filter assembly and slide the particle bin back into place.",
+                "citations": [
+                  "S6"
+                ]
+              }
+            ],
+            "safety_notes": [],
+            "uncertainty": "The evidence provided does not confirm that the filter is clogged; it only describes the steps to clean or replace the filter. The user should check the filter for clogs before proceeding with the cleaning or replacement.",
+            "sources": [
+              {
+                "id": "S1",
+                "doc_id": "3936",
+                "step_id": "18605",
+                "order": 0,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Slide out back bin by pressing the unmarked button on top of the Roomba.",
+                "quality_flag": null
+              },
+              {
+                "id": "S2",
+                "doc_id": "3936",
+                "step_id": "18608",
+                "order": 1,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Slide out yellow bar on particle bin to access filter",
+                "quality_flag": null
+              },
+              {
+                "id": "S3",
+                "doc_id": "3936",
+                "step_id": "18609",
+                "order": 2,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "This is the air filter assembly",
+                "quality_flag": null
+              },
+              {
+                "id": "S4",
+                "doc_id": "3936",
+                "step_id": "18610",
+                "order": 3,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Pop out filter mount by prying 2 points that hold it to the rest of the assembly",
+                "quality_flag": null
+              },
+              {
+                "id": "S5",
+                "doc_id": "3936",
+                "step_id": "18612",
+                "order": 4,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Thoroughly clean or replace the air filter. This can be done with compressed air or by rinsing it with water.",
+                "quality_flag": null
+              },
+              {
+                "id": "S6",
+                "doc_id": "3936",
+                "step_id": "18613",
+                "order": 5,
+                "title": "How to clean your Roomba 4100's air filter.",
+                "source_url": "https://www.ifixit.com/Guide/How+to+clean+your+Roomba+4100%27s+air+filter./3936",
+                "text": "Reassemble the air filter assembly and slide the particle bin back into place",
+                "quality_flag": null
+              }
+            ],
+            "validation_warnings": []
+          }
+        },
+        {
+          "query": "Starbucks Barista is not heating water",
+          "expected_doc_id": "4913",
+          "first_relevant_rank": 1,
+          "recall_at_k": true,
+          "step_order_metadata_valid": true,
+          "top_doc_ids": [
+            "4913",
+            "4913",
+            "4913",
+            "4825",
+            "4825"
+          ],
+          "answer_quality": {
+            "status": "failed",
+            "reason": "LLM answer failed citation or format checks: Do not recommend replacement from flagged meter evidence"
+          }
+        }
+      ]
+    }
+  }
+}
