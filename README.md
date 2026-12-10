@@ -1,4 +1,4 @@
-# Appliance Repair Assistant
+# Home Appliance Repair Assistant
 
 This project turns MyFixit appliance repair guides into a cited search and
 diagnostic assistant. The pipeline now includes preprocessing, FAISS vectors,
