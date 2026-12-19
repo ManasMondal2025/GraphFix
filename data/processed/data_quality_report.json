@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-05T19:32:45.727451",
+  "validation_result": {
+    "total_rows": 5064,
+    "total_unique_guides": 609,
+    "issues": {},
+    "warnings": {
+      "missing_subject_optional": 490
+    },
+    "passed": true
+  },
+  "csv_json_consistency": {
+    "consistent": true,
+    "issues": [],
+    "csv_rows": 5064,
+    "json_rows": 5064,
+    "csv_columns": [
+      "ancestors",
+      "candidate_actions",
+      "candidate_error_codes",
+      "category",
+      "doc_id",
+      "is_safety_step",
+      "order",
+      "safety_flags",
+      "step_id",
+      "subject",
+      "text_clean",
+      "text_raw",
+      "title",
+      "toolbox",
+      "tools_extracted",
+      "url"
+    ],
+    "json_columns": [
+      "ancestors",
+      "candidate_actions",
+      "candidate_error_codes",
+      "category",
+      "doc_id",
+      "is_safety_step",
+      "order",
+      "safety_flags",
+      "step_id",
+      "subject",
+      "text_clean",
+      "text_raw",
+      "title",
+      "toolbox",
+      "tools_extracted",
+      "url"
+    ]
+  },
+  "duplicate_analysis": {
+    "exact_duplicates_removed": 0,
+    "step_key_duplicates": 0,
+    "title_duplicate_groups": [
+      {
+        "title": "hamilton beach 70740 motor replacement",
+        "guide_ids": [
+          52350,
+          79888
+        ],
+        "count": 2
+      }
+    ],
+    "cross_guide_step_reuse_count": 816
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "total_manuals": 609,
+  "total_steps": 5064,
+  "unique_categories": 226,
+  "unique_subjects": 333,
+  "missing_values_by_column": {
+    "subject": 490
+  },
+  "exact_duplicate_rows": 0,
+  "duplicate_doc_step_pairs": 0,
+  "steps_per_manual": {
+    "min": 2,
+    "max": 27,
+    "mean": 8.32,
+    "median": 8.0
+  },
+  "total_tool_mentions": 2377,
+  "unique_tools": 172,
+  "steps_with_extracted_tools": 2237,
+  "total_toolbox_mentions": 15457,
+  "unique_toolbox_items": 218,
+  "total_candidate_action_mentions": 7096,
+  "steps_with_candidate_actions": 4408,
+  "top_action_verbs": [
+    [
+      "remove",
+      2588
+    ],
+    [
+      "pull",
+      824
+    ],
+    [
+      "lift",
+      570
+    ],
+    [
+      "screw",
+      521
+    ],
+    [
+      "unscrew",
+      387
+    ],
+    [
+      "pry",
+      244
+    ],
+    [
+      "push",
+      199
+    ],
+    [
+      "slide",
+      179
+    ],
+    [
+      "open",
+      145
+    ],
+    [
+      "replace",
+      124
+    ],
+    [
+      "disconnect",
+      113
+    ],
+    [
+      "unplug",
+      108
+    ],
+    [
+      "insert",
+      106
+    ],
+    [
+      "solder",
+      104
+    ],
+    [
+      "press",
+      91
+    ]
+  ],
+  "total_candidate_error_code_mentions": 29,
+  "steps_with_candidate_error_codes": 25,
+  "top_error_codes": [
+    [
+      "faulty",
+      6
+    ],
+    [
+      "FIRST",
+      5
+    ],
+    [
+      "FYI",
+      5
+    ],
+    [
+      "error",
+      4
+    ],
+    [
+      "F-DL",
+      1
+    ],
+    [
+      "errors",
+      1
+    ],
+    [
+      "FAR",
+      1
+    ],
+    [
+      "FROM",
+      1
+    ],
+    [
+      "fault was",
+      1
+    ],
+    [
+      "error codes",
+      1
+    ],
+    [
+      "FOR",
+      1
+    ],
+    [
+      "FINAL",
+      1
+    ],
+    [
+      "Error",
+      1
+    ]
+  ],
+  "steps_with_safety_flags": 734,
+  "safety_flag_category_counts": {
+    "unplug_instruction": 337,
+    "electrical_hazard": 40,
+    "fire_burn_hazard": 8,
+    "chemical_hazard": 13,
+    "explicit_warning": 195,
+    "sharp_mechanical": 223
+  },
+  "step_text_length": {
+    "min_chars": 3,
+    "max_chars": 1689,
+    "mean_chars": 155.9
+  },
+  "top_10_categories_by_steps": {
+    "iRobot Roomba 551": 96,
+    "Black and Decker 3-Cup Rice Cooker": 95,
+    "De'Longhi EC155": 85,
+    "Shark Professional Steam Pocket Mop": 78,
+    "Nostalgia Electrics RHP-310": 75,
+    "Rival Mini Chopper MC-67BL": 72,
+    "ARC-914SBD": 71,
+    "Shark Navigator Lift-Away Deluxe NV360": 70,
+    "Oster 3905": 69,
+    "SodaStream Source": 66
+  },
+  "source_profile": {
+    "total_guides": 609,
+    "total_steps": 5064,
+    "steps_min": 2,
+    "steps_max": 27,
+    "steps_avg": 8.32,
+    "missing_required_fields": {
+      "Title": 0,
+      "Category": 0,
+      "Guidid": 0,
+      "Url": 0,
+      "Steps": 0
+    },
+    "guides_with_empty_subject": 67
+  },
+  "generated_at": "2026-11-05T19:32:46.007222"
+}

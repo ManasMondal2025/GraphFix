@@ -1,0 +1,93 @@
+{
+  "$defs": {
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "doc_id": {
+          "title": "Doc Id",
+          "type": "string"
+        },
+        "step_id": {
+          "title": "Step Id",
+          "type": "string"
+        },
+        "source_url": {
+          "title": "Source Url",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 12,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc_id",
+        "step_id",
+        "source_url",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "pending_expert_review",
+        "approved",
+        "rejected",
+        "deprecated"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "requested_model": {
+      "title": "Requested Model",
+      "type": "string"
+    },
+    "manual_model": {
+      "title": "Manual Model",
+      "type": "string"
+    },
+    "reviewer": {
+      "default": "",
+      "title": "Reviewer",
+      "type": "string"
+    },
+    "reviewed_at": {
+      "default": "",
+      "title": "Reviewed At",
+      "type": "string"
+    },
+    "review_notes": {
+      "default": "",
+      "title": "Review Notes",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "status",
+    "requested_model",
+    "manual_model",
+    "source"
+  ],
+  "title": "CompatibilityRecord",
+  "type": "object"
+}

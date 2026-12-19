@@ -1,0 +1,59 @@
+2026-11-05 19:32:44,662  INFO      run_preprocessing  Pipeline started at 2026-11-05T19:32:44.662903
+2026-11-05 19:32:44,663  INFO      run_preprocessing  Project root: /Users/manasmondal/Desktop/Project
+2026-11-05 19:32:44,663  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:44,663  INFO      run_preprocessing  STEP 1: Loading raw data from /Users/manasmondal/Desktop/Project/MyFixit-Dataset-master/MyFixit-Dataset-master/jsons/Appliance.json
+2026-11-05 19:32:44,680  INFO      load_data  Loaded 609 guides, 0 bad lines
+2026-11-05 19:32:44,681  INFO      run_preprocessing  Profile: {'total_guides': 609, 'total_steps': 5064, 'steps_min': 2, 'steps_max': 27, 'steps_avg': 8.32, 'missing_required_fields': {'Title': 0, 'Category': 0, 'Guidid': 0, 'Url': 0, 'Steps': 0}, 'guides_with_empty_subject': 67}
+2026-11-05 19:32:44,681  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:44,681  INFO      run_preprocessing  STEP 2: Extracting and cleaning step-level records
+2026-11-05 19:32:44,777  INFO      extract_steps  Extracted 5064 step records (skipped 0 guides, 0 steps)
+2026-11-05 19:32:44,787  INFO      run_preprocessing  DataFrame shape after extraction: (5064, 12)  (skipped guides=0, steps=0)
+2026-11-05 19:32:44,788  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:44,788  INFO      run_preprocessing  STEP 3: Duplicate detection and removal
+2026-11-05 19:32:44,793  INFO      remove_duplicates  Exact duplicates removed: 0
+2026-11-05 19:32:44,794  INFO      remove_duplicates  Title-based duplicate groups: 1
+2026-11-05 19:32:44,905  INFO      remove_duplicates  Step IDs reused across different guides: 816
+2026-11-05 19:32:44,905  INFO      run_preprocessing  Exact duplicates removed     : 0
+2026-11-05 19:32:44,905  INFO      run_preprocessing  Duplicate (doc_id, step_id)  : 0 rows
+2026-11-05 19:32:44,905  INFO      run_preprocessing  Title-based dup groups       : 1  (not auto-removed)
+2026-11-05 19:32:44,905  INFO      run_preprocessing  Cross-guide step_id reuse    : 816  (expected behaviour)
+2026-11-05 19:32:44,905  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:44,906  INFO      run_preprocessing  STEP 4: Annotating candidate actions, error codes, safety flags
+2026-11-05 19:32:45,044  INFO      extract_actions  Steps with ≥1 candidate action verb: 4408 / 5064
+2026-11-05 19:32:45,148  INFO      extract_error_codes  Steps with ≥1 candidate error code: 25 / 5064
+2026-11-05 19:32:45,398  INFO      detect_safety_flags  Steps with ≥1 safety flag: 734 / 5064
+2026-11-05 19:32:45,398  INFO      run_preprocessing  Annotation complete
+2026-11-05 19:32:45,399  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:45,399  INFO      run_preprocessing  STEP 5: Saving clean outputs
+2026-11-05 19:32:45,462  INFO      run_preprocessing  Saved clean CSV: /Users/manasmondal/Desktop/Project/data/processed/appliance_repair_steps_clean.csv  (5064 rows)
+2026-11-05 19:32:45,640  INFO      run_preprocessing  Saved clean JSON: /Users/manasmondal/Desktop/Project/data/processed/appliance_repair_steps_clean.json  (5064 records)
+2026-11-05 19:32:45,642  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:45,642  INFO      run_preprocessing  STEP 6: Validating data quality
+2026-11-05 19:32:45,727  INFO      run_preprocessing  Validation PASSED — no critical issues found
+2026-11-05 19:32:45,727  INFO      run_preprocessing  CSV/JSON consistent: True
+2026-11-05 19:32:45,727  INFO      run_preprocessing  Saved quality report: /Users/manasmondal/Desktop/Project/data/processed/data_quality_report.json
+2026-11-05 19:32:45,727  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:45,727  INFO      run_preprocessing  STEP 7: Saving validated outputs
+2026-11-05 19:32:45,783  INFO      run_preprocessing  Saved validated CSV: /Users/manasmondal/Desktop/Project/data/processed/appliance_repair_steps_validated.csv  (5064 rows)
+2026-11-05 19:32:45,959  INFO      run_preprocessing  Saved validated JSON: /Users/manasmondal/Desktop/Project/data/processed/appliance_repair_steps_validated.json  (5064 records)
+2026-11-05 19:32:45,960  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:45,960  INFO      run_preprocessing  STEP 8: Computing and saving statistics
+2026-11-05 19:32:46,007  INFO      run_preprocessing  Saved statistics: /Users/manasmondal/Desktop/Project/data/processed/preprocessing_statistics.json
+2026-11-05 19:32:46,007  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:46,007  INFO      run_preprocessing  PIPELINE COMPLETE  (1.3 s)
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Manuals  : 609
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Steps    : 5064
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Categories: 226
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Steps w/ tools       : 2237
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Steps w/ actions     : 4408
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Steps w/ error codes : 25
+2026-11-05 19:32:46,007  INFO      run_preprocessing    Steps w/ safety flags: 734
+2026-11-05 19:32:46,008  INFO      run_preprocessing    Validation passed    : True
+2026-11-05 19:32:46,008  INFO      run_preprocessing  ============================================================
+2026-11-05 19:32:46,008  INFO      run_preprocessing  Outputs:
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/appliance_repair_steps_clean.csv
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/appliance_repair_steps_clean.json
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/appliance_repair_steps_validated.csv
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/appliance_repair_steps_validated.json
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/preprocessing_statistics.json
+2026-11-05 19:32:46,008  INFO      run_preprocessing    ✓  data/processed/data_quality_report.json

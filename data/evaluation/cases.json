@@ -1,0 +1,10 @@
+[
+  {"query": "Kenmore HE3 washer F-DL door lock error", "expected_doc_id": "3533"},
+  {"query": "Keurig K75 water pump replacement", "expected_doc_id": "4343"},
+  {"query": "clean Roomba 4100 air filter", "expected_doc_id": "3936"},
+  {"query": "Kenwood Chef A701A new feet replacement", "expected_doc_id": "10258"},
+  {"query": "test Starbucks Barista heating element", "expected_doc_id": "4913"},
+  {"query": "F-DL washer door will not open", "expected_doc_id": "3533"},
+  {"query": "Roomba 4100 filter clogged with dust", "expected_doc_id": "3936"},
+  {"query": "Starbucks Barista is not heating water", "expected_doc_id": "4913"}
+]

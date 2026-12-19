@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "snapshot": "G:\\GraphFix-main\\backups\\graphfix-c-20261210-230224",
+  "protected_files": 88,
+  "changed": [],
+  "sqlite_integrity": {
+    "browser-smoke-final.sqlite3": "ok",
+    "browser-smoke.sqlite3": "ok",
+    "graphfix-c-browser.sqlite3": "ok",
+    "live-smoke.sqlite3": "ok",
+    "revision-browser.sqlite3": "ok",
+    "sessions.sqlite3": "ok"
+  }
+}

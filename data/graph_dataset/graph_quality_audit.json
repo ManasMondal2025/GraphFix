@@ -1,0 +1,797 @@
+{
+  "audit_timestamp": "2026-11-05T21:05:19.959878",
+  "database_name": "DLCS",
+  "overall_status": "PASS",
+  "database_counts": {
+    "total_nodes": 6710,
+    "total_relationships": 26251,
+    "nodes_by_label": {
+      "RepairStep": 5064,
+      "Manual": 609,
+      "Component": 351,
+      "Category": 264,
+      "Tool": 170,
+      "Problem": 100,
+      "Part": 57,
+      "Appliance": 52,
+      "RepairAction": 43
+    },
+    "relationships_by_type": {
+      "REPAIRED_BY": 7096,
+      "HAS_STEP": 5064,
+      "NEXT_STEP": 4455,
+      "HAS_PROBLEM": 2456,
+      "USES_PART": 2456,
+      "REQUIRES_TOOL": 2373,
+      "BELONGS_TO_CATEGORY": 1809,
+      "HAS_COMPONENT": 542
+    },
+    "constraints": [
+      {
+        "name": "appliance_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Appliance"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "category_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Category"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "component_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Component"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "manual_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Manual"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "part_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Part"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "problem_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Problem"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "repairaction_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "RepairAction"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "repairstep_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "RepairStep"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      },
+      {
+        "name": "tool_entity_id",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labels": [
+          "Tool"
+        ],
+        "properties": [
+          "entity_id"
+        ]
+      }
+    ],
+    "constraint_count": 9,
+    "indexes": [
+      {
+        "name": "appliance_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Appliance"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "appliance_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Appliance"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "category_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Category"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "category_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Category"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "component_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Component"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "component_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Component"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "index_1b9dcc97",
+        "type": "LOOKUP",
+        "labels": null,
+        "properties": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "index_460996c0",
+        "type": "LOOKUP",
+        "labels": null,
+        "properties": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "manual_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Manual"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "manual_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Manual"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "part_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Part"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "part_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Part"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "problem_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Problem"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "problem_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Problem"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repair_step_doc_id",
+        "type": "RANGE",
+        "labels": [
+          "RepairStep"
+        ],
+        "properties": [
+          "doc_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repair_step_order",
+        "type": "RANGE",
+        "labels": [
+          "RepairStep"
+        ],
+        "properties": [
+          "order"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repairaction_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "RepairAction"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repairaction_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "RepairAction"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repairstep_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "RepairStep"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "repairstep_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "RepairStep"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "tool_entity_id",
+        "type": "RANGE",
+        "labels": [
+          "Tool"
+        ],
+        "properties": [
+          "entity_id"
+        ],
+        "state": "ONLINE"
+      },
+      {
+        "name": "tool_norm_name",
+        "type": "RANGE",
+        "labels": [
+          "Tool"
+        ],
+        "properties": [
+          "normalized_name"
+        ],
+        "state": "ONLINE"
+      }
+    ],
+    "index_count": 22,
+    "comparison_with_import_summary": {
+      "matches_import_summary": true,
+      "discrepancies": []
+    }
+  },
+  "relationship_audit": {
+    "checked_by_type": {
+      "HAS_STEP": 5064,
+      "BELONGS_TO_CATEGORY": 1809,
+      "REQUIRES_TOOL": 2373,
+      "REPAIRED_BY": 7096,
+      "USES_PART": 2456,
+      "HAS_PROBLEM": 2456,
+      "HAS_COMPONENT": 542,
+      "NEXT_STEP": 4455
+    },
+    "valid_by_type": {
+      "HAS_STEP": 5064,
+      "BELONGS_TO_CATEGORY": 1809,
+      "REQUIRES_TOOL": 2285,
+      "REPAIRED_BY": 7096,
+      "USES_PART": 2456,
+      "HAS_PROBLEM": 2456,
+      "HAS_COMPONENT": 542,
+      "NEXT_STEP": 4455
+    },
+    "missing_evidence": {},
+    "unsupported_in_source": {
+      "REQUIRES_TOOL": 88
+    },
+    "sample_issues": []
+  },
+  "traceability": {
+    "orphan_problems": {
+      "count": 0,
+      "sample": []
+    },
+    "manuals_with_problems": 595,
+    "manuals_without_problems": 14,
+    "steps_without_action": {
+      "count": 656,
+      "sample": [
+        "STEP_3936_18609",
+        "STEP_3936_18610",
+        "STEP_4913_22712",
+        "STEP_6980_29625",
+        "STEP_6980_29626"
+      ],
+      "percentage": 12.95
+    },
+    "steps_with_tool": 2235,
+    "full_path_traceability": {
+      "problems_traceable_to_actions": 100,
+      "manuals_with_traceable_solutions": 594,
+      "steps_in_traceable_paths": 4369
+    },
+    "sample_leak_traversal": [
+      {
+        "problem": "leak",
+        "manual": "How to Fix Leaking Dolce Gusto Genio",
+        "step_order": null,
+        "step": "Step 0 of How to Fix Leaking Dolce Gusto Genio",
+        "tools": [
+          "tr10 torx security screwdriver"
+        ],
+        "actions": [
+          "unplug",
+          "remove"
+        ]
+      },
+      {
+        "problem": "leak",
+        "manual": "How to Fix Leaking Dolce Gusto Genio",
+        "step_order": null,
+        "step": "Step 1 of How to Fix Leaking Dolce Gusto Genio",
+        "tools": [
+          "tr10 torx security screwdriver"
+        ],
+        "actions": [
+          "remove"
+        ]
+      },
+      {
+        "problem": "leak",
+        "manual": "How to Fix Leaking Dolce Gusto Genio",
+        "step_order": null,
+        "step": "Step 2 of How to Fix Leaking Dolce Gusto Genio",
+        "tools": [],
+        "actions": [
+          "open",
+          "pry",
+          "lower"
+        ]
+      },
+      {
+        "problem": "leak",
+        "manual": "How to Fix Leaking Dolce Gusto Genio",
+        "step_order": null,
+        "step": "Step 3 of How to Fix Leaking Dolce Gusto Genio",
+        "tools": [],
+        "actions": [
+          "remove",
+          "pull",
+          "pry"
+        ]
+      },
+      {
+        "problem": "leak",
+        "manual": "How to Fix Leaking Dolce Gusto Genio",
+        "step_order": null,
+        "step": "Step 4 of How to Fix Leaking Dolce Gusto Genio",
+        "tools": [
+          "2.5mm flathead screwdriver"
+        ],
+        "actions": [
+          "remove",
+          "disconnect"
+        ]
+      }
+    ]
+  },
+  "step_ordering": {
+    "manuals_audited": 609,
+    "consecutive_order_violations": 0,
+    "cross_manual_next_steps": 0,
+    "branching_steps": 0,
+    "orphan_intermediate_steps": 0,
+    "first_step_issues": 0,
+    "last_step_issues": 0,
+    "details": [],
+    "merging_steps": 0,
+    "manuals_with_order_gaps": 0
+  },
+  "provenance": {
+    "total_nodes_checked": 6710,
+    "total_relationships_checked": 26251,
+    "nodes_missing_source_text": 0,
+    "nodes_missing_doc_id_when_expected": 0,
+    "nodes_missing_url_when_expected": 0,
+    "relationships_missing_evidence": 0,
+    "relationships_missing_doc_id": 0,
+    "sample_missing_provenance": []
+  },
+  "cypher_tests": {
+    "query_1_sequential_repair_path": {
+      "execution_time_ms": 61.22,
+      "step_count": 6,
+      "results": [
+        {
+          "step_order": null,
+          "step": "Step 0 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "t20 torx screwdriver"
+          ],
+          "actions": [
+            "open",
+            "unplug",
+            "remove",
+            "pull"
+          ]
+        },
+        {
+          "step_order": null,
+          "step": "Step 1 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "solder"
+          ],
+          "actions": [
+            "unplug",
+            "solder",
+            "repair"
+          ]
+        },
+        {
+          "step_order": null,
+          "step": "Step 2 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "t20 torx screwdriver"
+          ],
+          "actions": [
+            "unplug",
+            "remove",
+            "slide",
+            "lift"
+          ]
+        },
+        {
+          "step_order": null,
+          "step": "Step 3 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "9 32 socket wrench"
+          ],
+          "actions": [
+            "disconnect"
+          ]
+        },
+        {
+          "step_order": null,
+          "step": "Step 4 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "screwdriver"
+          ],
+          "actions": [
+            "open",
+            "remove"
+          ]
+        },
+        {
+          "step_order": null,
+          "step": "Step 5 of Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "tools": [
+            "solder"
+          ],
+          "actions": [
+            "open",
+            "remove",
+            "pull",
+            "solder",
+            "clean",
+            "replace"
+          ]
+        }
+      ],
+      "status": "PASS"
+    },
+    "query_2_repair_chain_next_step": {
+      "execution_time_ms": 32.7,
+      "connection_count": 5,
+      "results": [
+        {
+          "from_order": null,
+          "to_order": null,
+          "rel_id": "REL_009d686bcc7a"
+        },
+        {
+          "from_order": null,
+          "to_order": null,
+          "rel_id": "REL_2ea7faf0dbed"
+        },
+        {
+          "from_order": null,
+          "to_order": null,
+          "rel_id": "REL_66124342236e"
+        },
+        {
+          "from_order": null,
+          "to_order": null,
+          "rel_id": "REL_85245fb182a8"
+        },
+        {
+          "from_order": null,
+          "to_order": null,
+          "rel_id": "REL_c49115684681"
+        }
+      ],
+      "status": "PASS"
+    },
+    "query_3_top_tools": {
+      "execution_time_ms": 22.77,
+      "top_10": [
+        {
+          "tool": "phillips 2 screwdriver",
+          "usage_count": 553
+        },
+        {
+          "tool": "phillips screwdriver",
+          "usage_count": 395
+        },
+        {
+          "tool": "opening tool",
+          "usage_count": 153
+        },
+        {
+          "tool": "metal spudger",
+          "usage_count": 124
+        },
+        {
+          "tool": "screwdriver",
+          "usage_count": 80
+        },
+        {
+          "tool": "ph0 phillips screwdriver",
+          "usage_count": 79
+        },
+        {
+          "tool": "needlenose pliers",
+          "usage_count": 71
+        },
+        {
+          "tool": "spudger",
+          "usage_count": 64
+        },
+        {
+          "tool": "t10 torx screwdriver",
+          "usage_count": 56
+        },
+        {
+          "tool": "wire cutter",
+          "usage_count": 53
+        }
+      ],
+      "status": "PASS"
+    },
+    "query_4_problem_component_association": {
+      "execution_time_ms": 51.16,
+      "records_found": 7,
+      "sample": [
+        {
+          "manual": "Repairing Bosch Dishwasher (SHU5315UC-06) Won't Fill (drain motor keeps running)",
+          "symptom": "leaking",
+          "components": []
+        },
+        {
+          "manual": "KitchenAid Classic Mixer K45SSWH Worm Gear Replacement",
+          "symptom": "leaking",
+          "components": [
+            "Worm Gear"
+          ]
+        },
+        {
+          "manual": "KitchenAid Classic Mixer K45SSWH Gasket Replacement",
+          "symptom": "leaking",
+          "components": [
+            "Gasket"
+          ]
+        },
+        {
+          "manual": "Disassembling KitchenAid Classic Mixer K45SSWH Motor Housing Cover",
+          "symptom": "leaking",
+          "components": [
+            "Motor Housing Cover"
+          ]
+        },
+        {
+          "manual": "How to Fix Leaking Dolce Gusto Genio",
+          "symptom": "leaking",
+          "components": []
+        },
+        {
+          "manual": "How to clean and maintain miele softtronic T8403c",
+          "symptom": "leaking",
+          "components": []
+        },
+        {
+          "manual": "How to Fix Leaking Dolce Gusto Genio",
+          "symptom": "leak",
+          "components": []
+        }
+      ],
+      "status": "PASS"
+    },
+    "query_5_end_to_end_traversal": {
+      "execution_time_ms": 42.5,
+      "traversals_found": 10,
+      "sample": [
+        {
+          "problem": "F-DL",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "first",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "front",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "feel",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "floor",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "fire",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "flood",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "for",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "full",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        },
+        {
+          "problem": "fine",
+          "manual": "Repairing Kenmore Elite HE3 Washer Control Board Relays",
+          "step_order": null,
+          "tool": "t20 torx screwdriver",
+          "action": "open"
+        }
+      ],
+      "status": "PASS"
+    }
+  }
+}

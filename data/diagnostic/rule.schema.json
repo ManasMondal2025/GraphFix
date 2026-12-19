@@ -1,0 +1,171 @@
+{
+  "$defs": {
+    "Condition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "subject": {
+          "default": "",
+          "title": "Subject",
+          "type": "string"
+        },
+        "positive_reports": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Positive Reports",
+          "type": "array"
+        },
+        "negative_reports": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Negative Reports",
+          "type": "array"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "required": [
+        "id",
+        "description",
+        "positive_reports",
+        "negative_reports",
+        "question",
+        "source"
+      ],
+      "title": "Condition",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "doc_id": {
+          "title": "Doc Id",
+          "type": "string"
+        },
+        "step_id": {
+          "title": "Step Id",
+          "type": "string"
+        },
+        "source_url": {
+          "title": "Source Url",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 12,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc_id",
+        "step_id",
+        "source_url",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "pending_expert_review",
+        "approved",
+        "rejected",
+        "deprecated"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "reviewer": {
+      "default": "",
+      "title": "Reviewer",
+      "type": "string"
+    },
+    "reviewed_at": {
+      "default": "",
+      "title": "Reviewed At",
+      "type": "string"
+    },
+    "review_notes": {
+      "default": "",
+      "title": "Review Notes",
+      "type": "string"
+    },
+    "models": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Models",
+      "type": "array"
+    },
+    "symptoms": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Symptoms",
+      "type": "array"
+    },
+    "component": {
+      "title": "Component",
+      "type": "string"
+    },
+    "hypothesis": {
+      "title": "Hypothesis",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    },
+    "conditions": {
+      "items": {
+        "$ref": "#/$defs/Condition"
+      },
+      "minItems": 1,
+      "title": "Conditions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "status",
+    "models",
+    "symptoms",
+    "component",
+    "hypothesis",
+    "source",
+    "conditions"
+  ],
+  "title": "Rule",
+  "type": "object"
+}

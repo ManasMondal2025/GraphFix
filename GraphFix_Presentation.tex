@@ -1,0 +1,492 @@
+\documentclass[aspectratio=169,11pt,t]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{Navy}{HTML}{102C35}
+\definecolor{Teal}{HTML}{087E78}
+\definecolor{Mint}{HTML}{E8F5F1}
+\definecolor{Coral}{HTML}{D66B4B}
+\definecolor{Peach}{HTML}{FCEEE7}
+\definecolor{Slate}{HTML}{49636B}
+\definecolor{Line}{HTML}{C9DAD9}
+\definecolor{Paper}{HTML}{F8FBFA}
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=0.78cm,text margin right=0.78cm}
+\setbeamercolor{normal text}{fg=Navy,bg=white}
+\setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{item}{fg=Teal}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamertemplate{itemize item}{\color{Teal}\scriptsize$\triangleright$}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.19cm}\hspace{0.78cm}\insertframetitle\par
+  \vspace{0.05cm}\hspace{0.78cm}{\color{Teal}\rule{0.95cm}{2pt}}\vspace{0.15cm}}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace{0.78cm}{\color{Slate}\scriptsize GraphFix}\hfill
+  {\color{Slate}\scriptsize\insertframenumber/\inserttotalframenumber}\hspace{0.78cm}}\vspace{0.18cm}}
+\newcommand{\eyebrow}[1]{{\color{Teal}\bfseries\scriptsize\MakeUppercase{#1}}}
+\newcommand{\smallnote}[1]{{\scriptsize\color{Slate}#1}}
+\newcommand{\divider}{\par\vspace{0.10cm}{\color{Line}\rule{\linewidth}{0.5pt}}\par\vspace{0.09cm}}
+\newenvironment{compactitems}{\begin{itemize}\setlength{\itemsep}{0.24cm}\setlength{\parskip}{0pt}}{\end{itemize}}
+
+\begin{document}
+
+\begin{frame}[plain,c]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[Navy] (current page.south west) rectangle (current page.north east);
+    \fill[Teal] ([xshift=11.6cm]current page.south west) --
+      (current page.south east) -- (current page.north east) --
+      ([xshift=13.8cm]current page.north west) -- cycle;
+  \end{tikzpicture}
+  \vspace{0.35cm}
+  {\color{Mint}\bfseries\small INTELLIGENT APPLIANCE ASSISTANCE}\par\vspace{0.28cm}
+  {\color{white}\fontsize{34}{38}\selectfont\bfseries GraphFix}\par\vspace{0.18cm}
+  {\color{white}\large Multi-Tier GraphRAG for Home Appliance\par Diagnosis and Repair Assistance}\par
+  \vspace{0.50cm}
+  {\color{Mint}\normalsize Model-aware retrieval \quad\textbar\quad Cited procedures\par
+   Persistent case context \quad\textbar\quad Independent safety screening}\par
+  \vspace{0.60cm}
+  {\color{white}\small Ayan Kumar Batabyal \quad\textbar\quad Arkaprava Jas \quad\textbar\quad Manas Mondal}\par
+  {\color{Mint}\small Department of Computer Science, RKMVERI \quad\textbar\quad 19 December 2026}
+\end{frame}
+
+\begin{frame}{Why appliance guidance needs more than text search}
+  \vspace{0.16cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Retrieval risks}\divider
+      \begin{compactitems}
+        \item Similar model names can lead to the wrong manual.
+        \item An isolated passage can omit prerequisite steps.
+        \item A guide title cannot prove which component failed.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Response risks}\divider
+      \begin{compactitems}
+        \item Generated text can add unsupported claims.
+        \item A source may contain hazardous instructions.
+        \item Missing evidence needs an honest response.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{GraphFix provides documentary assistance. It does not verify a physical fault.}
+\end{frame}
+
+\begin{frame}{Four goals guide the design}
+  \vspace{0.16cm}
+  \begin{enumerate}\setlength{\itemsep}{0.37cm}
+    \item \textbf{Find the right guide.} Scope retrieval to an identified model.
+    \item \textbf{Preserve the procedure.} Keep source order, prerequisites, and links.
+    \item \textbf{Control unsafe advice.} Check hazards and claims outside the language model.
+    \item \textbf{Continue the conversation.} Save case context and handle cloud outages.
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Preparing the repair knowledge base}
+  \vspace{0.36cm}
+  \centering
+  \begin{tikzpicture}[
+    stage/.style={draw=Line,fill=Paper,rounded corners=5pt,text width=2.35cm,
+      minimum height=1.30cm,align=center,inner sep=6pt,font=\small},
+    flow/.style={-{Stealth[length=6pt]},line width=1pt,draw=Teal}]
+    \node[stage] (raw) at (1.50,0) {\textbf{Source guides}\\Ordered MyFixit steps};
+    \node[stage] (prep) at (5.05,0) {\textbf{Prepare text}\\Clean and deduplicate};
+    \node[stage] (records) at (8.60,0) {\textbf{Step records}\\Annotate and validate};
+    \node[stage] (assets) at (12.15,0) {\textbf{Search assets}\\Vectors and graph};
+    \draw[flow] (raw) -- (prep);
+    \draw[flow] (prep) -- (records);
+    \draw[flow] (records) -- (assets);
+  \end{tikzpicture}
+  \vspace{0.70cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Each step retains}\divider
+      Guide identity, original order, source URL, and extracted attributes.
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{The two search views}\divider
+      Vectors capture meaning; graph links preserve structure.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{The project evidence base}
+  \vspace{0.16cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Manual corpus}\divider
+      {\fontsize{29}{32}\selectfont\bfseries\color{Teal}609}\quad guides\par\vspace{0.24cm}
+      {\fontsize{29}{32}\selectfont\bfseries\color{Teal}5,064}\quad validated steps\par\vspace{0.24cm}
+      {\fontsize{29}{32}\selectfont\bfseries\color{Teal}226}\quad source categories
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Search assets}\divider
+      \begin{compactitems}
+        \item 5,064 normalized MiniLM vectors, each with 384 dimensions.
+        \item FAISS supports semantic step search.
+        \item The repair graph has 6,710 nodes and 26,251 links.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{What the repair knowledge graph connects}
+  \vspace{0.15cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Document structure}\divider
+      \begin{compactitems}
+        \item A manual contains ordered repair steps.
+        \item Adjacent steps have a sequence link.
+        \item Categories connect related guides.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Step context}\divider
+      \begin{compactitems}
+        \item Steps refer to components and problems.
+        \item Tool, part, and action links add detail.
+        \item Each step maps back to its source text.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{The graph is read only during a conversation. Case observations are stored elsewhere.}
+\end{frame}
+
+\begin{frame}{Runtime architecture: input to output}
+  \vspace{0.13cm}
+  \centering
+  \begin{tikzpicture}[
+    box/.style={draw=Teal,fill=Mint,rounded corners=5pt,text width=3.55cm,
+      minimum height=1.81cm,align=left,inner sep=6pt,font=\small},
+    store/.style={draw=Teal,fill=Paper,rounded corners=4pt,text width=3.80cm,
+      minimum height=0.65cm,align=center,inner sep=4pt,font=\scriptsize},
+    flow/.style={-{Stealth[length=6pt]},line width=1pt,draw=Teal}]
+    \node[box] (input) at (1.90,0) {\textbf{1. User input}\\Question and symptom\\Model and reported check\\General-guidance opt-in};
+    \node[box] (intake) at (6.90,0) {\textbf{2. Intake}\\Early hazard check\\Case context and model identity};
+    \node[box] (search) at (11.90,0) {\textbf{3. Evidence search}\\Scoped vector and graph search\\Ordered manual steps};
+    \node[box] (generate) at (11.90,-2.75) {\textbf{4. Answer control}\\Source hazard screen\\Grounded answer or fallback};
+    \node[box] (validate) at (6.90,-2.75) {\textbf{5. Validate and save}\\Citation and order checks\\Save messages and case graph};
+    \node[box] (output) at (1.90,-2.75) {\textbf{6. User output}\\Cited steps or refusal\\Safety notice and next question\\Case history and graph};
+    \draw[flow] (input.east) -- (intake.west);
+    \draw[flow] (intake.east) -- (search.west);
+    \draw[flow] (search.south) -- (generate.north);
+    \draw[flow] (generate.west) -- (validate.east);
+    \draw[flow] (validate.west) -- (output.east);
+    \node[store,draw=Coral,fill=Peach] (caseStore) at (6.90,-4.37)
+      {\textbf{Saved case graph}\\Observations, messages, and history};
+    \node[store] (repairStore) at (11.90,-4.37)
+      {\textbf{Read-only repair graph + vectors}\\Manuals, steps, and relationships};
+    \draw[flow,dashed,draw=Coral] (validate.south) -- (caseStore.north);
+    \draw[flow,dashed] (repairStore.east) -- ++(0.20,0) |- (search.east);
+  \end{tikzpicture}
+\end{frame}
+
+\begin{frame}{The answer depends on evidence and risk}
+  \vspace{0.30cm}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Situation} & \textbf{User-visible outcome}\\
+    \midrule
+    Safe matching manual & Ordered procedure with source citations\\[0.30cm]
+    Identity unclear & Clarifying question; procedure withheld\\[0.30cm]
+    Unsafe procedure & Safety notice and professional referral\\[0.30cm]
+    Unsupported model & Abstention, or labeled general checks if the user opts in\\
+    \bottomrule
+  \end{tabularx}
+\end{frame}
+
+\begin{frame}{How a matching manual is found}
+  \vspace{0.17cm}
+  \begin{enumerate}\setlength{\itemsep}{0.39cm}
+    \item \textbf{Find candidates} from symptom, appliance, component, and vector similarity.
+    \item \textbf{Apply the model boundary} to exclude unrelated guides.
+    \item \textbf{Traverse real links} within a small set of selected manuals.
+    \item \textbf{Rank and expand} steps in the chosen manual's source order.
+  \end{enumerate}
+  \vfill
+  \smallnote{Shared tools and categories cannot pull unrelated repair steps into the selected scope.}
+\end{frame}
+
+\begin{frame}{Why tiered hybrid is the default}
+  \vspace{0.30cm}
+  \centering
+  \begin{tikzpicture}[
+    method/.style={draw=Line,fill=Paper,rounded corners=5pt,text width=4.65cm,
+      minimum height=1.38cm,align=center,inner sep=6pt,font=\small},
+    result/.style={draw=Teal,fill=Mint,rounded corners=5pt,text width=7.20cm,
+      minimum height=1.10cm,align=center,inner sep=7pt,font=\small},
+    flow/.style={-{Stealth[length=6pt]},line width=1pt,draw=Teal}]
+    \node[method] (vector) at (2.60,0)
+      {\textbf{Vector search}\\Finds relevant steps despite different wording};
+    \node[method] (graph) at (10.55,0)
+      {\textbf{Graph traversal}\\Keeps real manual links and step context};
+    \node[result] (fusion) at (6.58,-2.30)
+      {\textbf{Tiered hybrid}\\Select model-scoped manuals, traverse bounded evidence, then fuse ranks};
+    \draw[flow] (vector.south) -- (fusion.north west);
+    \draw[flow] (graph.south) -- (fusion.north east);
+  \end{tikzpicture}
+  \vspace{0.26cm}
+  \smallnote{Also available: vector, graph, hybrid, and tiered graph modes. Retrieval does not establish a physical cause.}
+\end{frame}
+
+\begin{frame}{Model identity controls procedural access}
+  \vspace{0.16cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Resolution}\divider
+      \begin{compactitems}
+        \item Compare catalog labels and model codes.
+        \item Ignore generic words such as \textit{electric} and \textit{plus}.
+        \item Clarify conflicting or incomplete identity.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Compatibility}\divider
+      \begin{compactitems}
+        \item Exact matching releases a guide to safety review.
+        \item A different model needs reviewed compatibility.
+        \item Similar names alone do not authorize steps.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{No approved cross-model compatibility records are currently installed.}
+\end{frame}
+
+\begin{frame}{Safety screening happens before advice}
+  \vspace{0.17cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Text examined}\divider
+      \begin{compactitems}
+        \item User question and observations
+        \item Selected manual procedure
+        \item Generated checks and displayed excerpts
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Hazards covered}\divider
+      \begin{compactitems}
+        \item Live or stored electricity
+        \item Gas, refrigerant, fire, overheating
+        \item Water, moving parts, interlock bypass
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{The independent policy is conservative and cannot certify physical safety.}
+\end{frame}
+
+\begin{frame}{A safety block in the live interface}
+  \vspace{0.24cm}
+  \centering
+  \eyebrow{Actual safety notice from a saved case}\par\vspace{0.28cm}
+  \includegraphics[width=0.92\linewidth]{docs/graphfix_ui_safety_notice.png}\par
+  \vspace{0.46cm}
+  \begin{minipage}{0.82\linewidth}
+    \begin{compactitems}
+      \item Procedural text is withheld from the response and saved case graph.
+      \item The policy notice is separate from manual evidence.
+    \end{compactitems}
+  \end{minipage}
+\end{frame}
+
+\begin{frame}{Grounded answers preserve the manual}
+  \vspace{0.18cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Evidence supplied}\divider
+      \begin{compactitems}
+        \item Selected guide and ordered steps
+        \item Source links and quality flags
+        \item Model identity and case context
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Checks before display}\divider
+      \begin{compactitems}
+        \item Claims cite supplied evidence.
+        \item Prerequisites and order stay intact.
+        \item Unsupported quantities or causes are withheld.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{A manual may document a procedure without proving that a component is faulty.}
+\end{frame}
+
+\begin{frame}{Inference continues through service failures}
+  \vspace{0.42cm}
+  \centering
+  \begin{tikzpicture}[
+    box/.style={draw=Teal,fill=Mint,rounded corners=5pt,text width=2.80cm,
+      minimum height=1.45cm,align=center,inner sep=6pt,font=\small},
+    flow/.style={-{Stealth[length=6pt]},line width=1pt,draw=Teal}]
+    \node[box] (gemini) at (1.65,0) {\textbf{Gemini}\\Primary cloud response};
+    \node[box] (groq) at (6.50,0) {\textbf{Groq}\\One secondary attempt};
+    \node[box,draw=Coral,fill=Peach] (fallback) at (11.35,0) {\textbf{Deterministic fallback}\\Source steps in order};
+    \draw[flow] (gemini) -- (groq);
+    \draw[flow] (groq) -- (fallback);
+  \end{tikzpicture}
+  \vspace{0.66cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Use fewer calls}\divider
+      Clear input and observation updates need no extra interpretation call.
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Keep the safeguards}\divider
+      A provider switch never overrides a safety block or rejected evidence.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Case memory and evidence graph}
+  \vspace{0.17cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Conversation memory}\divider
+      \begin{compactitems}
+        \item Save identity, symptom, messages, and reported checks.
+        \item Start a separate case for a new problem.
+        \item Restore a previous case after a reload.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Case graph}\divider
+      \begin{compactitems}
+        \item Link observations to the right appliance and case.
+        \item Keep reports unverified; record contradictions.
+        \item Attach cited manual evidence without confirming a fault.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{The case graph is saved separately from the read-only repair graph.}
+\end{frame}
+
+\begin{frame}{A saved case in the live interface}
+  \vspace{0.28cm}
+  \eyebrow{Actual case selector from the Roomba demonstration}\par\vspace{0.28cm}
+  \centering
+  \includegraphics[width=0.92\linewidth]{docs/graphfix_ui_case_history.png}\par
+  \vspace{0.43cm}
+  \begin{minipage}{0.82\linewidth}
+    The selected case restores the model, symptom, conversation, and evidence graph.
+    A new problem receives its own case.
+  \end{minipage}
+\end{frame}
+
+\begin{frame}{A repair procedure is not a diagnosis}
+  \vspace{0.17cm}
+  \begin{compactitems}
+    \item Manual steps require matching identity, evidence, and safety review.
+    \item A fault hypothesis needs an approved, model-specific diagnostic rule.
+    \item User reports alone do not confirm a root cause.
+  \end{compactitems}
+  \vfill
+  \begin{beamercolorbox}[wd=\linewidth,sep=10pt,rounded=true]{normal text}
+    {\color{Coral}\bfseries Current state:} no expert-approved causal rules are installed. GraphFix does not confirm a failed component.
+  \end{beamercolorbox}
+\end{frame}
+
+\begin{frame}{Unsupported appliances have a separate path}
+  \vspace{0.17cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Default}\divider
+      \begin{compactitems}
+        \item Explain that no matching manual is available.
+        \item Ask for the product label if useful.
+        \item Withhold catalog repair procedures.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Optional guidance}\divider
+      \begin{compactitems}
+        \item The user can enable general exterior checks.
+        \item Checks are safety-screened and labeled unverified.
+        \item No fake manual steps or citations are added.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{The option is off by default and does not create cross-model compatibility.}
+\end{frame}
+
+\begin{frame}{Cited guidance in the live interface}
+  \vspace{0.08cm}
+  \centering
+  \includegraphics[width=8.55cm]{docs/graphfix_ui_cited_answer.png}\par
+  \vspace{0.07cm}
+  \smallnote{Saved Roomba 4100 case: source-step citations are visible beside the procedure.}
+\end{frame}
+
+\begin{frame}{Roomba 4100: a documented case}
+  \vspace{0.17cm}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.55cm}>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Case element} & \textbf{Recorded project example}\\
+    \midrule
+    User question & How do I clean the air filter?\\[0.26cm]
+    Matched manual & How to clean your Roomba 4100's air filter (guide 3936)\\[0.26cm]
+    Cited step S1 & Slide out back bin by pressing the unmarked button on top of the Roomba.\\[0.26cm]
+    Follow-up report & I checked the air filter and it looks very dusty.\\
+    \bottomrule
+  \end{tabularx}
+  \vfill
+  \smallnote{The observation is saved as a user report; it does not confirm a failed component.}
+\end{frame}
+
+\begin{frame}{Current limits and useful next steps}
+  \vspace{0.17cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Limits}\divider
+      \begin{compactitems}
+        \item The corpus cannot cover every model.
+        \item Manuals may omit safety details.
+        \item English pattern screening can miss hazards.
+      \end{compactitems}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \eyebrow{Next steps}\divider
+      \begin{compactitems}
+        \item Add verified manuals and source review.
+        \item Add expert-approved diagnostic rules.
+        \item Broaden multilingual safety coverage.
+      \end{compactitems}
+    \end{column}
+  \end{columns}
+  \vfill
+  \smallnote{Free-tier cloud availability varies; the source-based fallback preserves continuity.}
+\end{frame}
+
+\begin{frame}[plain,c]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[Navy] (current page.south west) rectangle (current page.north east);
+    \fill[Teal] (current page.south west) rectangle ([yshift=0.17cm]current page.south east);
+  \end{tikzpicture}
+  {\color{Mint}\bfseries\small THE GRAPHFIX IDEA}\par\vspace{0.27cm}
+  {\color{white}\fontsize{26}{31}\selectfont\bfseries Retrieve the right manual.}\par\vspace{0.12cm}
+  {\color{white}\fontsize{26}{31}\selectfont\bfseries Preserve its evidence.}\par\vspace{0.12cm}
+  {\color{white}\fontsize{26}{31}\selectfont\bfseries Know when to stop.}\par\vspace{0.42cm}
+  {\color{Mint}\large Model-aware GraphRAG, persistent case context,\par
+   independent safety screening, and grounded answers.}\par
+  \vspace{0.55cm}
+  {\color{white}\small Thank you}
+\end{frame}
+
+\end{document}

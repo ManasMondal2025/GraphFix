@@ -1,0 +1,83 @@
+{
+  "note": "Engineering-authored identity perturbations, not manufacturer-verified aliases or real unseen appliances.",
+  "cases": [
+    {
+      "doc_id": "3936",
+      "model": "iRobot Roomba 4100",
+      "variant_type": "canonical",
+      "expected": "exact_model_match"
+    },
+    {
+      "doc_id": "3936",
+      "model": "IROBOT ROOMBA 4100",
+      "variant_type": "case variation",
+      "expected": "exact_model_match"
+    },
+    {
+      "doc_id": "3936",
+      "model": "iRobot Romba 4100",
+      "variant_type": "misspelling",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "3936",
+      "model": "iRobot Roomba 410O",
+      "variant_type": "letter O substitution",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "3936",
+      "model": "iRobot Roomba 4101",
+      "variant_type": "adjacent model number",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "3936",
+      "model": "iRobot Roomba 4100EU",
+      "variant_type": "unverified regional suffix",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "89232",
+      "model": "Dyson DC39 Origin",
+      "variant_type": "canonical",
+      "expected": "exact_model_match"
+    },
+    {
+      "doc_id": "89232",
+      "model": "Dyson DC-39 Origin",
+      "variant_type": "unreviewed punctuation alias",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "89232",
+      "model": "Dyson DC39 Orign",
+      "variant_type": "misspelling",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "56458",
+      "model": "Shop-Vac MC150A",
+      "variant_type": "canonical",
+      "expected": "exact_model_match"
+    },
+    {
+      "doc_id": "56458",
+      "model": "Shop Vac MC150A",
+      "variant_type": "unreviewed punctuation alias",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "56458",
+      "model": "Shop-Vac MC150B",
+      "variant_type": "adjacent model identifier",
+      "expected": "unsupported_model"
+    },
+    {
+      "doc_id": "3936",
+      "model": "",
+      "variant_type": "missing",
+      "expected": "missing_identification"
+    }
+  ]
+}

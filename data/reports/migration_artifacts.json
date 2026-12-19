@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-12-17T12:14:43.046652",
+  "checks": {
+    "embeddings_shape": {
+      "status": "PASS",
+      "shape": [
+        5064,
+        384
+      ],
+      "dtype": "float32"
+    },
+    "chunk_ids_length": {
+      "status": "PASS",
+      "length": 5064,
+      "expected": 5064
+    },
+    "faiss_index": {
+      "status": "PASS",
+      "ntotal": 5064,
+      "d": 384
+    },
+    "faiss_search_sanity": {
+      "status": "PASS",
+      "top_hit_index": 0,
+      "top_score": 1.0
+    },
+    "metadata_coverage": {
+      "status": "PASS",
+      "entries": 5064,
+      "expected": 5064
+    },
+    "vector_graph_mapping": {
+      "status": "PASS",
+      "total_rows": 5064,
+      "chunk_ids_filled": 5064,
+      "fill_rate": 1.0
+    }
+  },
+  "summary": {
+    "total_chunks": 5064,
+    "embedding_dim": 384,
+    "index_type": "IndexFlatIP (cosine similarity)",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "all_checks_passed": true
+  },
+  "passed": true,
+  "artifact_sha256": {
+    "data\\graph_dataset\\entities.json": "b2e702e526d8409c04cca684e22998dc4d1106f1be86dcf94b35fa6450ea9044",
+    "data\\graph_dataset\\extraction_report.json": "dc79e4c7d14eb000c6490251379370d692215c8caf023fba191c8f47561ffa17",
+    "data\\graph_dataset\\graph_extraction.log": "a9413c344e8ffa0a73b59b720b663a9f834bd43f8eb121c68470471ce32fd87b",
+    "data\\graph_dataset\\graph_quality_audit.json": "a764c42554ae123cb31c7cebc77f03d9664d2d6dbea542a7060e30d5d8a0db81",
+    "data\\graph_dataset\\graph_quality_audit.log": "11997643c2bd743ecbfe045dfff51799992eaa57842b607166dfe1bfe97de2f0",
+    "data\\graph_dataset\\graph_quality_audit.md": "01c856c67b8c4f29f74cb88b170a28935f8c46825559f80142bbd55bb2eb96f0",
+    "data\\graph_dataset\\neo4j_connect.py": "c6f06c2815f3feb54933f72aca54f5b7518fec6b7acfa947ff70c62987987b7f",
+    "data\\graph_dataset\\neo4j_constraints.cypher": "374cde6d280fc7105ff69675dba1d803bd9dae6f00a50f171198e1f1bd3d1083",
+    "data\\graph_dataset\\neo4j_import.cypher": "30320e3d9fa6515eb85ba42c59c4aa7919585e471aa1bfefc63ef8e96e9a3c32",
+    "data\\graph_dataset\\neo4j_import_summary.json": "6c30a5567272ad09db535114eec197a24b8639a2a7e7d4786b82a89cf533206c",
+    "data\\graph_dataset\\neo4j_run_import.py": "98c2cf5c1a575704002a5c8ed6b199da2c7785ebcf6a899d0554d7d426d0f074",
+    "data\\graph_dataset\\nodes.csv": "38b32dc22c8beef9097c5d67d2c00d057e64ffea9ee4fa382be421633264f1b2",
+    "data\\graph_dataset\\README.md": "c340976de67166e3565e29eb6879243b9761ecfdb0b2c56a159bae47f4204fb9",
+    "data\\graph_dataset\\relations.json": "0aea3109a592aff488572f2e11d99feda2547d7608e0787edddd20201fe55186",
+    "data\\graph_dataset\\relationships.csv": "b4a95f2d15bd269b2ae06f6f234db31b33d79f36a6eac837546bf424734c3854",
+    "data\\graph_dataset\\validation_report.json": "8d2623ca11befc7eba1f09d5d43e176da2a06add3e55303d7a7c7113741b3873",
+    "data\\graph_dataset\\vector_graph_mapping.csv": "52a1f3692be67941716a0953eb118fa2101290ae22200d23120bfcdf97335785",
+    "data\\vector_dataset\\chunk_ids.json": "3802e50fe3fabcdf1dc0ab9da369ccffc922fa67e19f0e6615abc565320e2211",
+    "data\\vector_dataset\\chunks_metadata.json": "0020b4c1f91ee303b01cb25330839b16b60b34cb9dd9d0e06b265746c9f7684c",
+    "data\\vector_dataset\\embeddings.npy": "d2799d7eb6ae9033ea17ecedcb357ef38a9b4128bd57e04e3402d4cdc66af43b",
+    "data\\vector_dataset\\index.faiss": "01aed058386faa87d32b1b06f241bb10cce8235d53031cb8fc11748b1f843171",
+    "data\\processed\\appliance_repair_steps_clean.csv": "4cd58f35b4f2810f4a04392c5a2a9167b4a53f37a5d94d66bc353a46964197f4",
+    "data\\processed\\appliance_repair_steps_clean.json": "75b72c1ebd34f9f2c0a0ff6e1566a1ba844ab9cfff0de47c22b8850162713e24",
+    "data\\processed\\appliance_repair_steps_validated.csv": "4cd58f35b4f2810f4a04392c5a2a9167b4a53f37a5d94d66bc353a46964197f4",
+    "data\\processed\\appliance_repair_steps_validated.json": "75b72c1ebd34f9f2c0a0ff6e1566a1ba844ab9cfff0de47c22b8850162713e24",
+    "data\\processed\\data_quality_report.json": "f1a1d17982b1a145e13650b5dc13d4859f00f4c8bc4ec4c580a11a4a033194b5",
+    "data\\processed\\preprocessing_statistics.json": "299beb19a5be93a723fd3e34ab486d4801ae82c3bdb74b62bee3159a966b5a3e",
+    "data\\evaluation\\cases.json": "8367036f5f25a697939dd73213db511e9061f6b197fd14fe73e45751518dc7b5",
+    "data\\evaluation\\comprehensive_cases.json": "986be780ce35d14df1a35291a7627ec942f34f5a9f3c9c9b596461ef880d2be4",
+    "data\\evaluation\\holdout_cases.json": "01f045c05a37579b75f53a5cc40885a398ae0b4be3834c913a6ea31d06ef69fe",
+    "data\\evaluation\\manual_registry.json": "9cdcf3f072a3ca13d9179fdc23b88ce78c4a383cc1491b92fef059490c615067",
+    "data\\evaluation\\source_quality_flags.json": "0037524be44326bfa11ea24fc1f4ae418ee5287a3ab9a9d9b0291082e92d681c",
+    "data\\evaluation\\tiered_cases.json": "353fb1e53f01b1898f34cc215ec9cf5110e14bb6abdd16e133245852b7dfedd1"
+  }
+}

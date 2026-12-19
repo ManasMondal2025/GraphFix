@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraphFix | Evidence-led appliance assistance</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23136e69'/%3E%3Ctext x='7' y='24' fill='white' font-size='24'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span> GraphFix</div>
+      <div id="system-status" class="status" role="status">Checking system</div>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">APPLIANCE DIAGNOSTICS</p>
+      <h1>Your AI appliance troubleshooting assistant.</h1>
+      <p>Describe your appliance problem and get evidence-based guidance from available repair documentation. You can supply the brand, model and observations naturally in chat.</p>
+    </section>
+    <details class="panel case-overview" aria-label="Diagnostic progress"><summary>Case overview and evidence status</summary><div id="diagnostic-progress">Describe your appliance problem to begin.</div></details>
+    <section class="panel" aria-labelledby="conversation-heading">
+      <h2 id="conversation-heading">Your conversation</h2>
+      <div id="conversation" aria-live="polite"></div>
+    </section>
+    <section class="workbench" aria-label="Repair search">
+      <form id="question-form">
+        <details class="identity-fields"><summary>Appliance details (optional if typed in chat)</summary>
+        <div class="appliance-fields"><div><label for="brand">Brand (optional)</label><input id="brand" type="text" maxlength="80" placeholder="Brand on the product label"></div><div><label for="appliance">Appliance type (optional)</label><input id="appliance" type="text" maxlength="120" placeholder="Vacuum, coffee maker, washer..."></div></div>
+        <label for="model">Appliance brand and model, if known</label>
+        <input id="model" name="model" type="text" maxlength="120" placeholder="Example: iRobot Roomba 4100, Keurig K75, or Keurig — model unknown">
+        <label for="symptom">Symptom or problem</label>
+        <input id="symptom" name="symptom" type="text" maxlength="500" placeholder="Example: Air filter clogged, or no water enters the cup">
+        <label for="observed-test">What you have already noticed or checked (optional)</label>
+        <input id="observed-test" name="observed_test" type="text" maxlength="500" placeholder="Example: Checked the filter; it looks clogged">
+        </details>
+        <label for="question">Ask a question or reply</label>
+        <textarea id="question" name="question" rows="3" minlength="3" maxlength="500" required placeholder="Describe your appliance problem, ask how to fix or inspect it, or answer a follow-up question..."></textarea>
+        <label class="checkbox-label"><input id="allow-general-guidance" type="checkbox"> Allow unverified general AI guidance (Gemini/Groq) when no catalog manual matches (opt-in)</label>
+        <div class="form-row">
+          <details class="retrieval-settings"><summary>Advanced search options</summary><label class="select-label" for="mode">Retrieval
+            <select id="mode" name="mode">
+              <option value="tiered_hybrid" selected>Tiered hybrid (Multi-tier GraphRAG)</option>
+              <option value="tiered_graph">Tiered graph</option>
+              <option value="hybrid">Hybrid</option>
+              <option value="vector">Vector only</option>
+              <option value="graph">Graph only</option>
+            </select>
+          </label></details>
+          <div class="actions"><button id="submit" type="submit">Ask about this problem</button><button id="new-case" type="button" class="secondary">Start new problem</button></div>
+        </div>
+      </form>
+    </section>
+    <div id="case-status" class="message" role="status">No active diagnostic case yet.</div>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <section class="panel" aria-label="Saved diagnostic cases">
+      <label for="case-history">Current case / restore previous case</label>
+      <select id="case-history"></select>
+    </section>
+    <div id="safety-notice" class="source-warning hidden" role="alert"></div>
+    <section class="panel" aria-labelledby="causes-heading"><h2 id="causes-heading">Possible causes and evidence</h2><p>These are candidates to discuss, not confirmed faults.</p><div id="possible-causes"></div></section>
+    <details class="panel" aria-labelledby="graph-heading"><summary>Advanced: diagnostic evidence graph</summary>
+      <h2 id="graph-heading">Diagnostic state and evidence graph</h2>
+      <p>Candidate faults are unconfirmed. Expand each group to inspect persisted facts, sources and relationships.</p>
+      <div id="diagnostic-graph"></div>
+    </details>
+    <section id="identification-section" class="panel hidden" aria-labelledby="identification-heading">
+      <h2 id="identification-heading">Identify your appliance</h2>
+      <div id="identification"></div>
+    </section>
+    <details id="answer-section" class="panel hidden"><summary>Latest answer and procedure</summary>
+      <p class="eyebrow">CITED GUIDANCE</p>
+      <h2 id="answer-heading">Answer</h2><button id="copy-answer" type="button" class="secondary">Copy answer</button>
+      <div id="answer"></div>
+    </details>
+    <details id="sources-section" class="panel hidden"><summary>Latest manual sources</summary>
+      <p class="eyebrow">SOURCE EVIDENCE</p>
+      <h2 id="sources-heading">Manual steps</h2>
+      <div id="sources"></div>
+    </details>
+    <footer>Manual evidence is presented for reference. Review each cited step against the linked original guide.</footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

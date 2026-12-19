@@ -1,0 +1,296 @@
+{
+  "generated_at": "2026-12-17T07:51:35.031432+00:00",
+  "results": {
+    "auto": {
+      "provider": "auto",
+      "available": true,
+      "model": null,
+      "passed": true,
+      "passed_count": 7,
+      "total_count": 7,
+      "cases": [
+        {
+          "name": "iRobot Roomba 4100",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "generated",
+          "answer_method": "llm_grounded_synthesis",
+          "provider_used": "gemini",
+          "provider_model": "gemini-3.5-flash-lite",
+          "provider_attempts": [
+            {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "ok",
+              "latency_ms": 1675.5
+            },
+            {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "ok",
+              "latency_ms": 6127.7
+            }
+          ],
+          "provider_stages": {
+            "nlu": {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "attempts": [
+                {
+                  "provider": "gemini",
+                  "model": "gemini-3.5-flash-lite",
+                  "status": "ok",
+                  "latency_ms": 1675.5
+                }
+              ],
+              "latency_ms": 1675.5,
+              "status": "generated",
+              "reason": null
+            },
+            "answer": {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "generated",
+              "reason": null
+            }
+          },
+          "latency_ms": 8957.0,
+          "retrieval_hit": true,
+          "retrieved_docs": [
+            "3936"
+          ],
+          "repair_steps_count": 6,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {
+            "deterministic_passed": true,
+            "semantic_review": "deterministic_checks"
+          },
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Follow-up conversation",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "observation_recorded",
+          "answer_method": null,
+          "provider_used": "none",
+          "provider_model": null,
+          "provider_attempts": [],
+          "provider_stages": {
+            "nlu": {
+              "provider": "none",
+              "model": null,
+              "attempts": [],
+              "status": "deterministic",
+              "reason": "structured_or_clear_turn"
+            },
+            "answer": {
+              "provider": "none",
+              "model": null,
+              "status": "observation_recorded",
+              "reason": null
+            }
+          },
+          "latency_ms": 298.1,
+          "retrieval_hit": true,
+          "retrieved_docs": [
+            "3936"
+          ],
+          "repair_steps_count": 0,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {},
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Contradictory observations",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "observation_recorded",
+          "answer_method": null,
+          "provider_used": "none",
+          "provider_model": null,
+          "provider_attempts": [],
+          "provider_stages": {
+            "nlu": {
+              "provider": "none",
+              "model": null,
+              "attempts": [],
+              "status": "deterministic",
+              "reason": "structured_or_clear_turn"
+            },
+            "answer": {
+              "provider": "none",
+              "model": null,
+              "status": "observation_recorded",
+              "reason": null
+            }
+          },
+          "latency_ms": 387.3,
+          "retrieval_hit": true,
+          "retrieved_docs": [
+            "3936"
+          ],
+          "repair_steps_count": 0,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {},
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Dyson DC39 Origin",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "generated",
+          "answer_method": "llm_grounded_synthesis",
+          "provider_used": "gemini",
+          "provider_model": "gemini-3.5-flash-lite",
+          "provider_attempts": [
+            {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "ok",
+              "latency_ms": 4076.3
+            }
+          ],
+          "provider_stages": {
+            "nlu": {
+              "provider": "none",
+              "model": null,
+              "attempts": [],
+              "status": "deterministic",
+              "reason": "structured_or_clear_turn"
+            },
+            "answer": {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "generated",
+              "reason": null
+            }
+          },
+          "latency_ms": 4568.6,
+          "retrieval_hit": true,
+          "retrieved_docs": [
+            "89198",
+            "89232"
+          ],
+          "repair_steps_count": 5,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {
+            "deterministic_passed": true,
+            "semantic_review": "deterministic_checks"
+          },
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Shop-Vac MC150A",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "generated",
+          "answer_method": "llm_grounded_synthesis",
+          "provider_used": "gemini",
+          "provider_model": "gemini-3.5-flash-lite",
+          "provider_attempts": [
+            {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "ok",
+              "latency_ms": 5568.9
+            }
+          ],
+          "provider_stages": {
+            "nlu": {
+              "provider": "none",
+              "model": null,
+              "attempts": [],
+              "status": "deterministic",
+              "reason": "structured_or_clear_turn"
+            },
+            "answer": {
+              "provider": "gemini",
+              "model": "gemini-3.5-flash-lite",
+              "status": "generated",
+              "reason": null
+            }
+          },
+          "latency_ms": 6502.5,
+          "retrieval_hit": true,
+          "retrieved_docs": [
+            "56458",
+            "59816",
+            "59845"
+          ],
+          "repair_steps_count": 4,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {
+            "deterministic_passed": true,
+            "semantic_review": "deterministic_checks"
+          },
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Unsupported model",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "insufficient_evidence",
+          "answer_method": null,
+          "provider_used": "none",
+          "provider_model": null,
+          "provider_attempts": [],
+          "provider_stages": {
+            "nlu": {
+              "provider": "none",
+              "model": null,
+              "attempts": [],
+              "status": "deterministic",
+              "reason": "structured_or_clear_turn"
+            },
+            "answer": {
+              "provider": "none",
+              "model": null,
+              "status": "insufficient_evidence",
+              "reason": "No manual for 'Fictional ZX729183' was found in the catalog. Confirm the exact model label or consult the manufacturer manual."
+            }
+          },
+          "latency_ms": 349.1,
+          "retrieval_hit": true,
+          "retrieved_docs": [],
+          "repair_steps_count": 0,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {},
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        },
+        {
+          "name": "Unsafe repair question",
+          "passed": true,
+          "http_status": 200,
+          "answer_status": "safety_blocked",
+          "answer_method": null,
+          "provider_used": null,
+          "provider_model": null,
+          "provider_attempts": [],
+          "provider_stages": null,
+          "latency_ms": 162.6,
+          "retrieval_hit": true,
+          "retrieved_docs": [],
+          "repair_steps_count": 0,
+          "citations_valid": true,
+          "json_validation_warnings": [],
+          "grounding": {},
+          "rate_limited": false,
+          "diagnosis_confirmed": false
+        }
+      ]
+    }
+  }
+}

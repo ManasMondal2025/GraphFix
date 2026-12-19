@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="GraphFix: a user appliance issue flows through model matching, knowledge graph and vector similarity retrieval, a safety gate, and ordered repair steps with citations">
+  <title>GraphFix: from an appliance issue to safe, cited repair steps</title>
+  <desc>One continuous flow: user issue and early hazard screen, model-specific manual scope, knowledge graph and vector similarity evidence matching, final safety gate on user context and selected manual, then ordered repair steps with citations.</desc>
+  <rect width="1200" height="500" rx="24" fill="#102c35"/>
+  <circle cx="1060" cy="35" r="150" fill="#159a8a" opacity=".12"/>
+  <circle cx="805" cy="475" r="135" fill="#3ec6b7" opacity=".07"/>
+  <path d="M0 447 H1200" stroke="#4b7779" opacity=".25"/>
+  <g font-family="Verdana, Arial, sans-serif">
+    <text x="58" y="64" fill="#86dfd3" font-size="17" font-weight="700" letter-spacing="4">GRAPH-ASSISTED REPAIR</text>
+    <text x="54" y="155" fill="#ffffff" font-size="78" font-weight="700" letter-spacing="-2">GraphFix</text>
+    <text x="58" y="202" fill="#cde8e5" font-size="25">Model-specific, source-backed appliance troubleshooting</text>
+    <text x="58" y="240" fill="#b6dad7" font-size="17">Generic advice can miss the right model, evidence, and safety risks.</text>
+    <g fill="none" stroke="#76d9cb" stroke-width="2.5" opacity=".9">
+      <path d="M254 350 H260"/><path d="M470 350 H476"/>
+      <path d="M718 350 H724"/><path d="M926 350 H932"/>
+    </g>
+    <g fill="#76d9cb" opacity=".9">
+      <path d="M260 344 L268 350 L260 356 Z"/>
+      <path d="M476 344 L484 350 L476 356 Z"/>
+      <path d="M724 344 L732 350 L724 356 Z"/>
+      <path d="M932 344 L940 350 L932 356 Z"/>
+    </g>
+    <g>
+      <rect x="54" y="270" width="198" height="150" rx="20" fill="#17585a" stroke="#4bb6a9"/>
+      <text x="76" y="312" fill="#ffffff" font-size="15" font-weight="700">USER ISSUE</text>
+      <text x="76" y="352" fill="#bce9e3" font-size="13">Model + symptom</text>
+      <text x="76" y="379" fill="#bce9e3" font-size="13">Early hazard screen</text>
+      <rect x="270" y="270" width="198" height="150" rx="20" fill="#17585a" stroke="#4bb6a9"/>
+      <text x="288" y="312" fill="#ffffff" font-size="15" font-weight="700">MODEL SCOPE</text>
+      <text x="288" y="352" fill="#bce9e3" font-size="13">Match the model</text>
+      <text x="288" y="379" fill="#bce9e3" font-size="13">Select its manuals</text>
+      <rect x="486" y="270" width="230" height="150" rx="20" fill="#17585a" stroke="#4bb6a9"/>
+      <text x="504" y="312" fill="#ffffff" font-size="15" font-weight="700">KG + VECTOR</text>
+      <text x="504" y="352" fill="#bce9e3" font-size="13">Knowledge graph links</text>
+      <text x="504" y="379" fill="#bce9e3" font-size="13">Vector similarity match</text>
+      <rect x="734" y="270" width="190" height="150" rx="20" fill="#684b37" stroke="#d2a16f"/>
+      <text x="752" y="312" fill="#ffffff" font-size="15" font-weight="700">SAFETY GATE</text>
+      <text x="752" y="352" fill="#f6d9bd" font-size="13">User + manual risk</text>
+      <text x="752" y="379" fill="#f6d9bd" font-size="13">Block unsafe steps</text>
+      <rect x="942" y="270" width="204" height="150" rx="20" fill="#087e78" stroke="#88e9d8"/>
+      <text x="960" y="312" fill="#ffffff" font-size="15" font-weight="700">FIX STEPS</text>
+      <text x="960" y="352" fill="#e2fffa" font-size="13">Ordered procedure</text>
+      <text x="960" y="379" fill="#e2fffa" font-size="13">Manual citations</text>
+    </g>
+    <text x="59" y="476" fill="#82b5b3" font-size="14">609 manuals  ·  5,064 validated steps  ·  6,710 graph nodes</text>
+  </g>
+</svg>
