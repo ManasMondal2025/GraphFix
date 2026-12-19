@@ -1,6 +1,0 @@
-{
-  "STEP_4913_22711": {
-    "issue": "The manual treats a zero or near-zero continuity reading as an open circuit. General multimeter guidance distinguishes low resistance/continuity from OL/open. Do not recommend replacement based on a zero reading from this excerpt alone; verify with the meter and component specifications or a qualified technician.",
-    "reference_url": "https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-check-fuse-with-multimeter"
-  }
-}
